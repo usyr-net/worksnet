@@ -521,12 +521,14 @@
   /* ---------- services page extras ---------- */
   .pay-strip{ display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:12px;
     margin:30px auto 0; width:fit-content; max-width:100%; padding:16px 26px; }
-  @media (max-width:560px){ .pay-strip{ padding:18px 20px; width:100%; } }
+  @media (max-width:560px){ .pay-strip{ padding:18px 20px; width:100%; } .pay-label{ flex-basis:100%; text-align:center; } }
   .pay-label{ font-family:'JetBrains Mono',monospace; font-size:12.5px; color:var(--mist); }
   .pay-chip{ display:inline-flex; align-items:center; gap:9px; font-size:13.5px; font-weight:600;
     border:1px solid rgba(255,255,255,0.1); background:rgba(255,255,255,0.03);
     padding:9px 16px; border-radius:999px; }
   .pay-chip svg{ width:17px; height:17px; stroke:var(--cyan-bright); flex:none; }
+  .pay-chip img{ display:block; flex:none; }
+  .pay-cards{ gap:10px; }
   .grid-note{ margin:22px 0 0; font-size:13px; color:var(--mist-dim); text-align:center; }
   .grid-note a{ color:var(--mist); }
   /* ---------- bot or web strip ---------- */
@@ -770,8 +772,10 @@
       <p class="grid-note">All services are subject to our <a href="privacy.html">Acceptable Use Policy</a>.</p>
     <div class="pay-strip glass">
       <span class="pay-label">Fund your balance with</span>
-      <span class="pay-chip"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M8 8h8M12 8v9"/></svg>Crypto (USDT)</span>
+      <span class="pay-chip"><img src="usdt.png" alt="" width="18" height="18" loading="lazy">USDT</span>
+      <span class="pay-chip"><img src="bitcoin.png" alt="" width="18" height="18" loading="lazy">Bitcoin</span>
       <span class="pay-chip"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-6 9 6"/><line x1="5" y1="10" x2="5" y2="18"/><line x1="10" y1="10" x2="10" y2="18"/><line x1="14" y1="10" x2="14" y2="18"/><line x1="19" y1="10" x2="19" y2="18"/><line x1="3" y1="20" x2="21" y2="20"/></svg>Bank transfer</span>
+      <span class="pay-chip pay-cards"><img src="cards.png" alt="Visa, Mastercard and American Express" width="94" height="18" loading="lazy">Card</span>
     </div>
     </div>
   </section>
