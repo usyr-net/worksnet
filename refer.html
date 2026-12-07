@@ -453,7 +453,10 @@
     transition:border-color .18s ease, transform .18s ease;
   }
   .footer-cta:hover{ border-color:rgba(102,255,255,0.55); transform:translateY(-2px); }
-  .footer-cta svg{ width:17px; height:17px; }
+  .footer-cta{ overflow:hidden; background:none; border:1.5px solid rgba(170,246,255,0.65);
+    box-shadow:0 0 18px rgba(64,217,255,0.45); transition:border-color .18s ease, transform .18s ease, box-shadow .18s ease; }
+  .footer-cta:hover{ border-color:rgba(170,246,255,0.95); box-shadow:0 0 22px rgba(64,217,255,0.7); }
+  .footer-cta img{ width:100%; height:100%; object-fit:cover; display:block; }
   .footer-head{
     font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:1.4px;
     text-transform:uppercase; color:var(--cyan); margin:0 0 16px;
@@ -749,10 +752,10 @@
         </div>
         <p class="footer-tagline">Built for scale. Delivered in seconds.</p>
         <div class="footer-links">
-        <a class="footer-cta" href="https://t.me/wrksnetBot" target="_blank" rel="noopener" aria-label="Message us on Telegram" title="Message @wrksnetBot on Telegram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7Z"/></svg></a>
-        <a class="footer-cta" href="https://instagram.com/wrksnet" target="_blank" rel="noopener" aria-label="Follow us on Instagram" title="Follow @wrksnet on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none"/></svg></a>
-        <a class="footer-cta" href="https://x.com/wrksnet" target="_blank" rel="noopener" aria-label="Follow us on X" title="Follow @wrksnet on X"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="4" x2="20" y2="20"/><line x1="20" y1="4" x2="4" y2="20"/></svg></a>
-        <a class="footer-cta" href="mailto:contact@wrksnet.com" aria-label="Email us" title="contact@wrksnet.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 6l10 7 10-7"/></svg></a>
+        <a class="footer-cta" href="https://t.me/wrksnetBot" target="_blank" rel="noopener" aria-label="Message us on Telegram" title="Message @wrksnetBot on Telegram"><img src="social-telegram.webp" alt="" width="38" height="38" loading="lazy" decoding="async"></a>
+        <a class="footer-cta" href="https://instagram.com/wrksnet" target="_blank" rel="noopener" aria-label="Follow us on Instagram" title="Follow @wrksnet on Instagram"><img src="social-instagram.webp" alt="" width="38" height="38" loading="lazy" decoding="async"></a>
+        <a class="footer-cta" href="https://x.com/wrksnet" target="_blank" rel="noopener" aria-label="Follow us on X" title="Follow @wrksnet on X"><img src="social-x.webp" alt="" width="38" height="38" loading="lazy" decoding="async"></a>
+        <a class="footer-cta" href="mailto:contact@wrksnet.com" aria-label="Email us" title="contact@wrksnet.com"><img src="social-mail.webp" alt="" width="38" height="38" loading="lazy" decoding="async"></a>
         </div>
       </div>
       <div class="footer-col">
