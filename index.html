@@ -373,6 +373,19 @@
     white-space:nowrap; transition:opacity .18s ease; }
   .svc-more:hover{ opacity:.75; }
 
+  .secu-zone{ position:relative; z-index:1; padding:clamp(70px,8vw,100px) 0; margin:0 0 clamp(40px,5vw,64px); }
+  .secu-seal{ position:absolute; top:0; left:50%; width:54px; height:54px; margin:-27px 0 0 -27px; border-radius:50%; z-index:2;
+    display:grid; place-items:center; background:radial-gradient(circle at 35% 30%,#16205a,#070b26 70%);
+    border:1.5px solid rgba(170,246,255,.65); box-shadow:0 0 0 6px rgba(5,8,28,.9), 0 0 26px rgba(64,217,255,.45); }
+  .secu-seal svg{ width:24px; height:24px; fill:none; stroke:var(--cyan-bright); stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round; }
+  .secu-line{ position:absolute; left:50%; width:min(1140px,92vw); transform:translateX(-50%); height:1px; pointer-events:none;
+    background:linear-gradient(90deg,transparent,rgba(102,255,255,.55) 30%,rgba(168,101,230,.55) 70%,transparent); }
+  .secu-line::after{ content:""; position:absolute; inset:-3px 20%; background:inherit; filter:blur(6px); opacity:.7; }
+  .secu-line.t{ top:0; } .secu-line.b{ bottom:0; }
+  .secu-zone.szb{ background:
+      radial-gradient(55% 65% at 50% 50%,rgba(64,217,255,.10),transparent 72%),
+      radial-gradient(40% 60% at 85% 100%,rgba(137,59,204,.10),transparent 70%),
+      linear-gradient(180deg,rgba(16,24,70,.55),rgba(11,17,52,.72) 50%,rgba(16,24,70,.55)); }
   /* ---------- security ---------- */
   .secu-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:16px; max-width:980px; margin:0 auto; }
   .secu{ position:relative; padding:26px 24px 22px; display:flex; flex-direction:column; gap:10px; }
@@ -805,7 +818,8 @@
   </section>
 
   <!-- security -->
-  <section class="sec" style="padding-top:0;">
+  <section class="secu-zone szb">
+    <span class="secu-line t"></span><span class="secu-line b"></span><span class="secu-seal" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2.2"/><path d="M8 10.5V7.8a4 4 0 0 1 8 0v2.7"/><path d="M12 14.5v2.2"/></svg></span>
     <div class="wrap">
       <div class="sec-head center">
         <h2>Your account, <span class="grad">protected.</span></h2>
