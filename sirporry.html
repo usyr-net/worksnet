@@ -693,7 +693,7 @@
         <p class="footer-head">Explore</p>
         <a href="services.html">Services</a>
         <a href="usd-virtual-cards.html">USD Virtual Cards</a>
-        <a href="approach.html">Our Approach</a>
+        <a href="about.html">About Us</a>
         <a href="refer.html">Refer &amp; Earn</a>
         <a href="services.html#testimonials">Testimonials</a>
       </div>
@@ -799,7 +799,7 @@
   /* main pages, once the current one has finished loading: a speculation rule in
      Chrome and Edge, a plain fetch everywhere else. Each page is fetched once. */
   if (!document.getElementById('site-header')) return;
-  var MAIN = ['index.html','services.html','approach.html','refer.html',
+  var MAIN = ['index.html','services.html','about.html','refer.html',
               'contact.html','privacy.html','usd-virtual-cards.html'];
   function eager(){
     var todo = MAIN.filter(function(p){ return !seen[new URL(p, location.href).pathname]; });
