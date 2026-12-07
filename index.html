@@ -373,6 +373,24 @@
     white-space:nowrap; transition:opacity .18s ease; }
   .svc-more:hover{ opacity:.75; }
 
+  /* ---------- security ---------- */
+  .secu-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:16px; max-width:980px; margin:0 auto; }
+  .secu{ position:relative; padding:26px 24px 22px; display:flex; flex-direction:column; gap:10px; }
+  .secu-ic{ width:50px; height:50px; border-radius:15px; display:grid; place-items:center; margin-bottom:6px;
+    background:linear-gradient(145deg,rgba(102,255,255,.16),rgba(137,59,204,.16));
+    border:1px solid rgba(102,255,255,.28); box-shadow:0 10px 26px -14px rgba(102,255,255,.55), inset 0 1px 0 rgba(255,255,255,.08); }
+  .secu-ic svg{ width:24px; height:24px; stroke:var(--cyan-bright); fill:none; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round; }
+  .secu h3{ font-size:18px; font-weight:700; letter-spacing:-0.3px; margin:0; color:var(--ink); }
+  .secu p{ font-size:14px; line-height:1.6; color:var(--mist); margin:0; }
+  .secu-tag{ margin-top:auto; padding-top:10px; display:inline-flex; align-items:center; gap:8px;
+    font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:1.2px; text-transform:uppercase; color:#7ef0b5; }
+  .secu-tag i{ width:7px; height:7px; border-radius:50%; background:#3ee08f; box-shadow:0 0 0 3px rgba(62,224,143,.16), 0 0 10px rgba(62,224,143,.7); }
+  @media (max-width:860px){
+    .secu-grid{ grid-template-columns:1fr; gap:12px; }
+    .secu{ display:grid; grid-template-columns:50px 1fr; column-gap:16px; row-gap:4px; padding:20px 18px; }
+    .secu-ic{ grid-row:span 3; margin:0; }
+    .secu-tag{ padding-top:4px; }
+  }
   /* ---------- steps ---------- */
   .steps{ display:grid; grid-template-columns:repeat(3,1fr); gap:clamp(18px,2.4vw,30px); }
   .step-n{ font-family:'JetBrains Mono',monospace; font-size:13px; font-weight:700; color:#080b16;
@@ -777,6 +795,36 @@
             <h3>Get what you need</h3>
             <p>Pick a service from the menu and it is delivered to you on the spot.</p>
           </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- security -->
+  <section class="sec" style="padding-top:0;">
+    <div class="wrap">
+      <div class="sec-head center">
+        <h2>Your account, <span class="grad">protected.</span></h2>
+        <p>Security is built into every WRKSNET account, from the moment you sign up to every order you place.</p>
+      </div>
+      <div class="secu-grid">
+        <div class="secu glass">
+          <span class="secu-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6 4.5 5.6v5.8c0 4.6 3.1 8.5 7.5 10 4.4-1.5 7.5-5.4 7.5-10V5.6L12 2.6z"/><path d="m8.6 12.2 2.4 2.4 4.4-4.6"/></svg></span>
+          <h3>SSL Encryption</h3>
+          <p>Bank-level security. Every connection to WRKSNET is encrypted end to end.</p>
+          <span class="secu-tag"><i></i>Encrypted</span>
+        </div>
+        <div class="secu glass">
+          <span class="secu-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.2"/><path d="M8 10.5V7.8a4 4 0 0 1 8 0v2.7"/><path d="M12 14.5v2.2"/></svg></span>
+          <h3>2FA Enabled</h3>
+          <p>Two-factor authentication adds a second check before anyone can get into your account.</p>
+          <span class="secu-tag"><i></i>Enabled</span>
+        </div>
+        <div class="secu glass">
+          <span class="secu-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.2"/><path d="M12 7v5.2l3.3 2"/></svg></span>
+          <h3>24/7 Monitoring</h3>
+          <p>Accounts and transactions are watched around the clock.</p>
+          <span class="secu-tag"><i></i>Always on</span>
         </div>
       </div>
     </div>
