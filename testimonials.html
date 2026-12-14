@@ -6,7 +6,8 @@
 <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
 <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#070d2e">
 <title>Testimonials — WrksNet</title>
 <meta name="description" content="Real reviews from WrksNet users, plus a way to leave your own.">
 <meta name="robots" content="noindex, follow">
@@ -371,6 +372,11 @@
   @media (max-width:700px){
     .verify-bar{ -webkit-backdrop-filter:saturate(160%) blur(8px); backdrop-filter:saturate(160%) blur(8px); }
   }
+  /* ---------- full screen: extend under the notch and home bar ---------- */
+  :root{ --vbar:calc(34px + env(safe-area-inset-top, 0px)); }
+  .verify-bar{ padding-top:env(safe-area-inset-top, 0px); }
+  @media (min-width:561px){ .wrap{ padding-left:max(24px, env(safe-area-inset-left, 0px)); padding-right:max(24px, env(safe-area-inset-right, 0px)); } }
+  footer{ padding-bottom:calc(50px + env(safe-area-inset-bottom, 0px)); }
 </style>
 <script type="application/ld+json">
 {

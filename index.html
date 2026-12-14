@@ -6,7 +6,8 @@
 <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
 <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#070d2e">
 <title>WrksNet — Digital Products, Delivered in Seconds</title>
 <meta name="description" content="WrksNet delivers digital products instantly — gift cards, USD virtual cards, phone numbers, eSIMs, web services, bill pay, PDF tools, fax and letters, all in one place.">
 <meta name="google-site-verification" content="phjoX-05HRzp2Mz59ewG2NMIjCmtCHpPmOtlS_jU1WI">
@@ -610,13 +611,53 @@
   }
 
   /* ---------- WRKSNET AI ---------- */
-  .ai-box{ display:flex; align-items:center; justify-content:space-between; gap:clamp(24px,4vw,56px); flex-wrap:wrap; }
-  .ai-copy{ flex:1 1 520px; }
+  .ai-box{ display:grid; grid-template-columns:1.1fr .9fr; gap:clamp(24px,4vw,56px); align-items:center;
+    padding:clamp(28px,3.4vw,46px) 0 clamp(28px,3.4vw,46px) clamp(22px,3.2vw,46px); }
+  .ai-box.half{ align-items:end; padding-bottom:0; }
+  .ai-box.half .ai-copy{ padding-bottom:clamp(28px,3.4vw,46px); align-self:center; }
   .ai-copy .eyebrow{ margin-bottom:20px; }
   .ai-copy h2{ font-size:clamp(26px,3.6vw,40px); line-height:1.14; font-weight:700; letter-spacing:-0.9px; margin:0 0 14px; }
-  .ai-copy p.ai-lede{ font-size:16px; line-height:1.65; color:var(--mist); margin:0; max-width:34em; }
-  .ai-cta{ flex:0 0 auto; }
-  @media (max-width:560px){ .ai-cta{ flex:1 1 100%; } .ai-cta .btn{ width:100%; } }
+  .ai-copy p.ai-lede{ font-size:16px; line-height:1.65; color:var(--mist); margin:0 0 26px; max-width:30em; }
+  .aip-wrap{ display:flex; justify-content:center; padding-right:clamp(22px,3.2vw,46px); }
+  .aip{ width:290px; flex:0 0 290px; border-radius:44px; padding:10px;
+    background:linear-gradient(150deg,#3a4a8f 0%,#1a2460 32%,#0b1036 70%,#2a3a80 100%);
+    box-shadow:0 0 0 1.5px rgba(155,255,255,.42), 0 30px 60px rgba(0,0,0,.45); }
+  .aip-wrap.half .aip{ border-bottom-left-radius:0; border-bottom-right-radius:0; padding-bottom:0; }
+  .aip-scr{ border-radius:35px; overflow:hidden; background:#0a1238; display:flex; flex-direction:column; }
+  .aip-wrap.full .aip-scr{ min-height:560px; }
+  .aip-wrap.half .aip-scr{ border-bottom-left-radius:0; border-bottom-right-radius:0; }
+  .aip-wrap.half .aip-chat{ padding-bottom:26px; }
+  .aip-bar{ display:flex; justify-content:space-between; align-items:center; padding:13px 22px 6px; font-size:12.5px; font-weight:600; color:#e6eaed; }
+  .aip-isl{ width:78px; height:22px; border-radius:12px; background:#03050f; }
+  .aip-sig{ display:flex; gap:2px; align-items:flex-end; }
+  .aip-sig b{ width:3px; border-radius:1px; background:#e6eaed; } .aip-sig b:nth-child(1){height:5px} .aip-sig b:nth-child(2){height:7px} .aip-sig b:nth-child(3){height:9px}
+  .aip-head{ display:flex; align-items:center; gap:10px; padding:10px 16px 12px; border-bottom:1px solid rgba(255,255,255,.07); }
+  .aip-head img{ width:34px; height:34px; border-radius:50%; box-shadow:0 0 0 1.5px rgba(170,246,255,.65); }
+  .aip-head b{ display:block; font-size:14px; font-weight:700; letter-spacing:.4px; }
+  .aip-head small{ display:block; font-size:11.5px; color:var(--mint); }
+  .aip-chat{ display:flex; flex-direction:column; gap:9px; padding:14px 12px; flex:1; }
+  .aip-b{ max-width:84%; font-size:13px; line-height:1.45; padding:9px 12px; border-radius:15px; color:var(--ink); }
+  .aip-b.ai{ align-self:flex-start; background:#16205a; border:1px solid rgba(255,255,255,.08); border-bottom-left-radius:5px; }
+  .aip-b.me{ align-self:flex-end; background:linear-gradient(100deg,rgba(102,255,255,.16),rgba(137,59,204,.30)); border:1px solid rgba(102,255,255,.22); border-bottom-right-radius:5px; }
+  .aip-pill{ display:block; width:max-content; margin-top:8px; font-size:12px; font-weight:650; color:#080b16;
+    background:linear-gradient(100deg,var(--cyan),var(--violet)); padding:6px 14px; border-radius:999px; }
+  .aip-in{ display:flex; align-items:center; justify-content:space-between; margin:0 12px 14px; padding:9px 9px 9px 15px;
+    border-radius:999px; background:#121a4a; border:1px solid rgba(255,255,255,.1); font-size:12.5px; color:var(--mist); }
+  .aip-in i{ width:30px; height:30px; border-radius:50%; background:linear-gradient(100deg,var(--cyan),var(--violet)); display:flex; align-items:center; justify-content:center; color:#080b16; }
+  .aip-in svg{ width:15px; height:15px; }
+  @media (max-width:860px){
+    .ai-box, .ai-box.half{ grid-template-columns:1fr; padding:28px 22px 0; }
+    .ai-box.full{ padding-bottom:28px; }
+    .ai-box .ai-copy{ padding-bottom:0; }
+    .aip-wrap{ padding-right:0; }
+    .ai-box.half .aip-wrap{ margin-top:4px; }
+  }
+  @media (max-width:560px){ .ai-copy .btn{ width:100%; } .aip{ width:270px; flex-basis:270px; } }
+  /* ---------- full screen: extend under the notch and home bar ---------- */
+  :root{ --vbar:calc(34px + env(safe-area-inset-top, 0px)); }
+  .verify-bar{ padding-top:env(safe-area-inset-top, 0px); }
+  @media (min-width:561px){ .wrap, .header-row{ padding-left:max(24px, env(safe-area-inset-left, 0px)); padding-right:max(24px, env(safe-area-inset-right, 0px)); } }
+  footer{ padding-bottom:calc(36px + env(safe-area-inset-bottom, 0px)); }
 </style>
 <script type="application/ld+json">
 {
@@ -835,15 +876,22 @@
   <!-- wrksnet ai -->
   <section class="sec" style="padding-top:0;">
     <div class="wrap">
-      <div class="glass glass-pad ai-box">
+      <div class="glass ai-box half">
         <div class="ai-copy">
           <p class="eyebrow"><i></i>WRKSNET AI</p>
           <h2>Just type what <span class="grad">you need.</span></h2>
-          <p class="ai-lede">Open AI mode in the web app and say it in your own words. It can top up airtime and data, register a domain, and help you pick the right eSIM for your trip.</p>
-        </div>
-        <div class="ai-cta">
+          <p class="ai-lede">Open AI mode in the web app and say it in your own words. It can register a domain, help you pick the right eSIM for your trip, and top up data and airtime.</p>
           <a class="btn btn-main" href="https://my.wrksnet.com/login">Try AI mode <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
         </div>
+        <div class="aip-wrap half" aria-hidden="true"><div class="aip"><div class="aip-scr">
+              <div class="aip-bar"><span>12:00</span><i class="aip-isl"></i><span class="aip-sig"><b></b><b></b><b></b></span></div>
+              <div class="aip-head"><img src="logo.png" alt="" width="34" height="34" loading="lazy" decoding="async"><div><b>WRKSNET AI</b><small>AI mode</small></div></div>
+              <div class="aip-chat">
+                <div class="aip-b ai">I can perform every task for you. What do you need today?</div>
+                <div class="aip-b me">Register brightbakery.com for my shop</div>
+                <div class="aip-b ai">brightbakery.com is available. Tap Confirm to register it with your balance.<span class="aip-pill">Confirm</span></div>
+              </div>
+            </div></div></div>
       </div>
     </div>
   </section>
