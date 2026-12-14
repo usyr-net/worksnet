@@ -633,6 +633,10 @@
   .verify-bar{ padding-top:env(safe-area-inset-top, 0px); }
   @media (min-width:561px){ .wrap, .header-row{ padding-left:max(24px, env(safe-area-inset-left, 0px)); padding-right:max(24px, env(safe-area-inset-right, 0px)); } }
   footer{ padding-bottom:calc(36px + env(safe-area-inset-bottom, 0px)); }
+  /* iPhone (iOS 26 Safari): no screen-sized fixed layers, so the page runs under the toolbar */
+  .bg-layer{ position:absolute; inset:auto; top:0; left:0; right:0; height:100vh; height:100lvh; }
+  .verify-bar{ background:linear-gradient(180deg,#070d2e,#050920); }
+  header.is-stuck{ background:#050920; }
 </style>
 <script type="application/ld+json">
 {
