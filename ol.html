@@ -578,6 +578,8 @@
   .bg-layer{ position:absolute; inset:auto; top:0; left:0; right:0; height:100vh; height:100lvh; }
   .verify-bar{ background:linear-gradient(180deg,#070d2e,#050920); }
   header.is-stuck{ background:#050920; }
+  .band-close .btn{ min-width:230px; justify-content:center; }
+  @media (max-width:560px){ .band-close .btn{ width:100%; min-width:0; } }
 </style>
 <script type="application/ld+json">
 {
@@ -793,32 +795,15 @@
     </div>
   </section>
 
-  <!-- cta band -->
+  <!-- closing band -->
   <section class="sec" style="padding-top:0;">
     <div class="wrap">
-      <div class="band" style="text-align:center;">
-        <h2>Ready to get started?</h2>
-        <p style="margin-left:auto; margin-right:auto;">See what is available and what it costs. No commitment,
-          and you can browse before you buy.</p>
+      <div class="band band-close" style="text-align:center;">
+        <h2>Ready when you are.</h2>
+        <p style="margin-left:auto; margin-right:auto;">Create your account in a minute and get what you need in seconds. Have a question first? Our support team is here around the clock.</p>
         <div class="btn-row" style="justify-content:center;">
-          <a class="btn btn-main" href="services.html">View services &amp; pricing <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- contact band -->
-  <section class="sec" style="padding-top:0;">
-    <div class="wrap">
-      <div class="band band-split" style="background:linear-gradient(135deg,rgba(255,255,255,0.045),rgba(255,255,255,0.015));">
-        <div>
-          <h2 style="font-size:clamp(21px,2.6vw,27px); margin-bottom:9px;">Questions before you order?</h2>
-          <p>Our team answers directly in the web app and the bot. You can also reach us by email if you would rather
-            put it in writing.</p>
-        </div>
-        <div class="routes">
-          <a class="route" href="https://t.me/wrksnetBot?start=ref_1735305824" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7Z"/></svg> 24/7 Live Support</a>
-          <a class="route" href="mailto:contact@wrksnet.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 6l10 7 10-7"/></svg> Email Support</a>
+          <a class="btn btn-main" href="https://my.wrksnet.com/r/web_354f20e352d1">Get started <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+          <a class="btn btn-soft" href="contact.html">Talk to support</a>
         </div>
       </div>
     </div>
