@@ -414,7 +414,7 @@
   .upd-cta{ display:flex; flex-direction:column; align-items:center; gap:14px; text-align:center; }
   .upd-note{ font-size:13.5px; color:var(--mist-dim); margin:0; }
   @media (max-width:860px){ .upd-grid{ grid-template-columns:1fr; } }
-  .footer-grid{ display:grid; grid-template-columns:1.7fr 1fr 1fr 1fr; gap:40px; padding-bottom:34px; }
+  .footer-grid{ display:grid; grid-template-columns:1.7fr 1fr 1fr; gap:40px; padding-bottom:34px; }
   .footer-brand{ display:flex; align-items:center; gap:10px; }
   .footer-brand .brand-mark{ width:30px; height:30px; }
   .footer-tagline{ font-size:13px; color:var(--mist-dim); margin:11px 0 20px; max-width:250px; }
@@ -442,9 +442,8 @@
   }
   .fine-print{ font-size:12px; color:var(--mist-dim); line-height:1.7; margin:0; max-width:620px; }
   .footer-copy{ font-size:12px; color:var(--mist-dim); margin:0; white-space:nowrap; }
-  @media (max-width:820px){ .footer-grid{ grid-template-columns:1fr 1fr; gap:30px; } }
+  @media (max-width:820px){ .footer-grid{ grid-template-columns:1fr 1fr; gap:32px 20px; } .footer-grid > div:first-child{ grid-column:1 / -1; } }
   @media (max-width:520px){
-    .footer-grid{ grid-template-columns:1fr; gap:26px; }
     .footer-copy{ white-space:normal; }
   }
 
@@ -611,13 +610,14 @@
   "sameAs": [
     "https://x.com/wrksnet",
     "https://instagram.com/wrksnet",
+    "https://facebook.com/wrksnet",
     "https://t.me/wrksnetBot"
   ],
   "contactPoint": [
     {
       "@type": "ContactPoint",
       "contactType": "customer support",
-      "email": "contact@wrksnet.com",
+      "email": "support@wrksnet.com",
       "url": "https://www.wrksnet.com/contact.html",
       "availableLanguage": [
         "English"
@@ -833,8 +833,9 @@
         <div class="footer-links">
         <a class="footer-cta" href="https://t.me/wrksnetBot?start=ref_1735305824" target="_blank" rel="noopener" aria-label="Message us on Telegram" title="Message @wrksnetBot on Telegram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7Z"/></svg></a>
         <a class="footer-cta" href="https://instagram.com/wrksnet" target="_blank" rel="noopener" aria-label="Follow us on Instagram" title="Follow @wrksnet on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+        <a class="footer-cta" href="https://facebook.com/wrksnet" target="_blank" rel="noopener" aria-label="Follow us on Facebook" title="Follow WRKSNET on Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
         <a class="footer-cta" href="https://x.com/wrksnet" target="_blank" rel="noopener" aria-label="Follow us on X" title="Follow @wrksnet on X"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="4" x2="20" y2="20"/><line x1="20" y1="4" x2="4" y2="20"/></svg></a>
-        <a class="footer-cta" href="mailto:contact@wrksnet.com" aria-label="Email us" title="contact@wrksnet.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 6l10 7 10-7"/></svg></a>
+        <a class="footer-cta" href="mailto:support@wrksnet.com" aria-label="Email us" title="support@wrksnet.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 6l10 7 10-7"/></svg></a>
         </div>
       </div>
       <div class="footer-col">
@@ -850,11 +851,6 @@
         <a href="contact.html">Contact</a>
         <a href="privacy.html">Privacy Policy</a>
         <a href="privacy.html">Terms &amp; Acceptable Use</a>
-      </div>
-      <div class="footer-col">
-        <p class="footer-head">Get started</p>
-        <a href="https://t.me/wrksnetBot?start=ref_1735305824" target="_blank" rel="noopener">Open the bot</a>
-        <a href="contact.html">Talk to support</a>
       </div>
     </div>
     <div class="footer-base">
