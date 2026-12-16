@@ -9,13 +9,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#070d2e">
 <title>WrksNet — Digital Products, Delivered in Seconds</title>
-<meta name="description" content="WrksNet delivers digital products instantly — gift cards, USD virtual cards, phone numbers, eSIMs, web services, bill pay, PDF tools, event tickets, fax and letters, all in one place.">
+<meta name="description" content="WrksNet delivers digital products instantly — gift cards, phone numbers, eSIMs, web services, bill pay, PDF tools, event tickets, fax and letters, all in one place.">
 <meta name="google-site-verification" content="phjoX-05HRzp2Mz59ewG2NMIjCmtCHpPmOtlS_jU1WI">
 <link rel="canonical" href="https://www.wrksnet.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="WrksNet">
 <meta property="og:title" content="WrksNet — Digital Products, Delivered in Seconds">
-<meta property="og:description" content="WrksNet delivers digital products instantly — gift cards, USD virtual cards, phone numbers, eSIMs, web services, bill pay, PDF tools, event tickets, fax and letters, all in one place.">
+<meta property="og:description" content="WrksNet delivers digital products instantly — gift cards, phone numbers, eSIMs, web services, bill pay, PDF tools, event tickets, fax and letters, all in one place.">
 <meta property="og:url" content="https://www.wrksnet.com/">
 <meta property="og:image" content="https://www.wrksnet.com/og-image.jpg">
 <meta property="og:image:width" content="1200">
@@ -673,6 +673,53 @@
     background:linear-gradient(150deg,var(--violet),var(--cyan)); z-index:1; }
 
 
+
+    /* ---------- hero: the WRKSNET app on a phone (built in HTML, so it stays crisp) ---------- */
+    .app-stage{ padding-bottom:0 !important; justify-content:flex-end !important; }
+    .v-app{ aspect-ratio:auto !important; width:100%; height:clamp(440px,40vw,512px); display:flex; justify-content:center; align-items:flex-start; }
+    .v-app > .dev{ position:relative; }
+    .dev{ width:300px; flex:none; aspect-ratio:300/628; padding:9px; border-radius:52px;
+      background:linear-gradient(145deg,#4a4e5c 0%,#202330 34%,#2f3342 60%,#14161f 100%);
+      box-shadow:inset 0 0 0 1px rgba(255,255,255,.1), inset 0 1px 0 rgba(255,255,255,.24),
+                 0 0 0 1px rgba(0,0,0,.55), 0 46px 90px -24px rgba(0,0,0,.85); }
+    .dev-k{ position:absolute; width:3px; border-radius:2px; background:#2b2f3c; }
+    .dev-k.k1{ left:-3px; top:104px; height:26px; } .dev-k.k2{ left:-3px; top:150px; height:50px; } .dev-k.k3{ left:-3px; top:210px; height:50px; }
+    .dev-k.k4{ right:-3px; top:170px; height:78px; }
+    .scr{ position:relative; height:100%; border-radius:44px; overflow:hidden; color:#fff; padding:0 14px;
+      background:radial-gradient(120% 55% at 30% 0%,#1b3478 0%,#0e1a4c 45%,#0a1138 100%); font-family:'Poppins',sans-serif; }
+    .scr::after{ content:''; position:absolute; inset:0; pointer-events:none;
+      background:linear-gradient(125deg,rgba(255,255,255,.07),rgba(255,255,255,0) 34%); }
+    .isl{ position:absolute; top:10px; left:50%; width:88px; height:25px; margin-left:-44px; border-radius:999px; background:#000; }
+    .sb{ display:flex; justify-content:space-between; align-items:center; height:46px; padding:0 14px 0 18px; font-size:13px; font-weight:600; }
+    .sb span{ display:flex; align-items:center; gap:5px; } .sb svg{ height:10px; width:auto; fill:#fff; }
+    .sb .bt{ display:block; width:22px; height:11px; border-radius:3.5px; border:1px solid rgba(255,255,255,.5); padding:1.5px; }
+    .sb .bt i{ display:block; width:85%; height:100%; border-radius:2px; background:#fff; }
+    .a-hd{ display:flex; align-items:center; gap:9px; margin:10px 0 16px; }
+    .a-hd img{ width:30px; height:30px; border-radius:50%; box-shadow:0 0 14px rgba(102,255,255,.45); }
+    .a-hd b{ flex:1; font-size:15px; font-weight:800; letter-spacing:.3px; } .a-hd b em{ font-style:normal; color:#66ffff; }
+    .a-cb{ display:grid; place-items:center; width:30px; height:30px; border-radius:50%; border:1px solid rgba(255,255,255,.16); background:rgba(255,255,255,.04); }
+    .a-cb.a-mn{ width:38px; border-radius:15px; }
+    .a-cb svg{ width:15px; height:15px; fill:none; stroke:#66ffff; stroke-width:1.9; stroke-linecap:round; stroke-linejoin:round; }
+    .a-bal{ display:block; padding:16px 15px 15px; border-radius:18px; border:1px solid rgba(255,255,255,.1);
+      background:linear-gradient(160deg,rgba(255,255,255,.08),rgba(255,255,255,.025)); box-shadow:inset 0 1px 0 rgba(102,255,255,.16); }
+    .a-bal small{ display:block; font-size:11px; color:rgba(255,255,255,.55); }
+    .a-bal > b{ display:flex; align-items:center; gap:6px; font-size:26px; font-weight:800; margin:6px 0 13px; }
+    .a-bal > b span{ font-size:17px; letter-spacing:2px; } .a-bal > b svg{ width:17px; height:17px; margin-left:8px; fill:none; stroke:#66ffff; stroke-width:2; stroke-linecap:round; }
+    .a-btns{ display:flex; gap:8px; } .a-btns i{ flex:1; font-style:normal; text-align:center; font-size:12.5px; font-weight:700; padding:9px 0; border-radius:999px; }
+    .a-dep{ color:#071022; background:linear-gradient(90deg,#66ffff,#8b4fd9); } .a-wd{ border:1px solid rgba(255,255,255,.16); }
+    .a-sec{ font-size:13.5px; font-weight:700; margin:18px 0 10px; }
+    .a-row{ display:flex; margin-bottom:8px; border-radius:16px; border:1px solid rgba(255,255,255,.09); background:rgba(255,255,255,.035); }
+    .a-t{ flex:1; display:flex; align-items:center; gap:7px; padding:11px 8px 11px 9px; min-width:0; }
+    .a-t + .a-t{ border-left:1px solid rgba(255,255,255,.08); }
+    .a-t b{ flex:1; font-size:11px; font-weight:700; line-height:1.2; white-space:nowrap; } .a-t em{ font-style:normal; font-size:15px; font-weight:700; }
+    .a-ic{ flex:none; display:grid; place-items:center; width:28px; height:28px; border-radius:9px; box-shadow:0 6px 14px -6px var(--c,#000); }
+    .a-ic svg{ width:15px; height:15px; fill:none; stroke:#071022; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
+    .a-esim{ background:linear-gradient(150deg,#7ef3ee,#1f9b9b); --c:#2dd4bf; } .a-phone{ background:linear-gradient(150deg,#6ee7a0,#16a34a); --c:#4ade80; }
+    .a-gift{ background:linear-gradient(150deg,#f9a8d4,#be185d); --c:#f472b6; } .a-web{ background:linear-gradient(150deg,#5eead4,#0f766e); --c:#2dd4bf; }
+    .a-docs{ background:linear-gradient(150deg,#93c5fd,#1d4ed8); --c:#60a5fa; } .a-more{ background:linear-gradient(150deg,#fde68a,#d97706); --c:#fbbf24; }
+    @media (max-width:860px){ .v-app{ height:500px; } }
+    @media (max-width:420px){ .v-app{ height:478px; } .dev{ width:286px; } }
+  
   @media (max-width:860px){ .still{ max-width:360px; margin:0 auto; } }
   @media (max-width:420px){ .still{ max-width:300px; } .c-num{ font-size:11px; letter-spacing:1.8px; } }
 
@@ -769,7 +816,7 @@
     "width": 192,
     "height": 192
   },
-  "description": "WrksNet provides everyday digital services: gift cards, USD virtual cards, phone numbers, eSIMs, web services, bill pay, PDF tools, event tickets, fax and letters.",
+  "description": "WrksNet provides everyday digital services: gift cards, phone numbers, eSIMs, web services, bill pay, PDF tools, event tickets, fax and letters.",
   "email": "contact@wrksnet.com",
   "sameAs": [
     "https://x.com/wrksnet",
@@ -857,28 +904,22 @@
             <span class="qsp-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.6l7.5 3v6c0 5-3.2 8.6-7.5 9.9C7.7 20.2 4.5 16.6 4.5 11.6v-6l7.5-3Z"/></svg>Private</span>
           </div>
         </div>
-        <div class="phone-stage">
-          <div class="still" role="img" aria-label="A WrksNet USD card, an eSIM chip and a posted envelope">
-
-            <div class="st-env" aria-hidden="true">
-              <span class="e-flap"></span><span class="e-stamp"></span>
-            </div>
-
-            <div class="st-card" aria-hidden="true">
-              <div class="c-face">
-                <div class="c-top">
-                  <span class="c-brand">WRKS<em>NET</em></span>
-                  <span class="c-usd">USD</span>
+        <div class="phone-stage app-stage">
+          <div class="still v-app" role="img" aria-label="The WRKSNET web app home screen with eSIM, Phone Numbers, Gift Cards, Web Services, Docs and Sign, and More Services">
+              <div class="dev" aria-hidden="true">
+                <span class="dev-k k1"></span><span class="dev-k k2"></span><span class="dev-k k3"></span><span class="dev-k k4"></span>
+                <div class="scr">
+                  <span class="isl"></span>
+                  <div class="sb"><b>9:41</b><span><svg viewBox="0 0 18 12"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg><svg viewBox="0 0 16 12"><path d="M8 11.5 5.6 8.9a3.4 3.4 0 0 1 4.8 0zM3.4 6.7a6.4 6.4 0 0 1 9.2 0l-1.2 1.2a4.8 4.8 0 0 0-6.8 0zM1.2 4.5a9.5 9.5 0 0 1 13.6 0l-1.2 1.2a7.8 7.8 0 0 0-11.2 0z"/></svg><i class="bt"><i></i></i></span></div>
+                  <div class="a-hd"><img src="logo.png" alt="" width="30" height="30"><b>WRKS<em>NET</em></b><i class="a-cb"><svg viewBox="0 0 24 24"><path d="M6 9a6 6 0 0 1 12 0c0 5 2 6 2 6H4s2-1 2-6M10 19a2 2 0 0 0 4 0"/></svg></i><i class="a-cb a-mn"><svg viewBox="0 0 24 24"><path d="M5 7h14M5 12h14M5 17h14"/></svg></i></div>
+                  <div class="a-bal"><small>Available Balance</small><b>$<span>&bull;&bull;&bull;&bull;&bull;</span><svg viewBox="0 0 24 24"><path d="M3 3l18 18M10.6 5.1A10 10 0 0 1 12 5c6.4 0 10 7 10 7a17 17 0 0 1-3.2 4M6.6 6.6C3.8 8.4 2 12 2 12s3.6 7 10 7a9.7 9.7 0 0 0 5.4-1.6M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg></b>
+                    <span class="a-btns"><i class="a-dep">Deposit</i><i class="a-wd">Withdraw</i></span></div>
+                  <div class="a-sec">Our Services</div>
+                  <span class="a-row"><span class="a-t"><i class="a-ic a-esim"><svg viewBox="0 0 24 24"><rect x="6" y="3" width="12" height="18" rx="2.5"/><rect x="9" y="11" width="6" height="6" rx="1"/></svg></i><b>eSIM</b><em style="color:#66ffff">&#8250;</em></span><span class="a-t"><i class="a-ic a-phone"><svg viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></i><b>Phone<br>Numbers</b><em style="color:#4ade80">&#8250;</em></span></span><span class="a-row"><span class="a-t"><i class="a-ic a-gift"><svg viewBox="0 0 24 24"><rect x="3.5" y="8" width="17" height="4" rx="1"/><path d="M5 12v8.5h14V12M12 8v12.5M12 8c-2.5 0-4.5-1-4.5-2.7S9.5 3 12 8zM12 8c2.5 0 4.5-1 4.5-2.7S14.5 3 12 8z"/></svg></i><b>Gift Cards</b><em style="color:#f472b6">&#8250;</em></span><span class="a-t"><i class="a-ic a-web"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></i><b>Web<br>Services</b><em style="color:#2dd4bf">&#8250;</em></span></span><span class="a-row"><span class="a-t"><i class="a-ic a-docs"><svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 17c1.5-2 2.5-3 3-2s-.5 2 .5 2 1.5-1.5 2.5-1"/></svg></i><b>Docs &amp;<br>Sign</b><em style="color:#60a5fa">&#8250;</em></span><span class="a-t"><i class="a-ic a-more"><svg viewBox="0 0 24 24"><path d="M3.5 7.5L12 3l8.5 4.5v9L12 21l-8.5-4.5z"/><path d="M3.5 7.5L12 12l8.5-4.5M12 12v9"/></svg></i><b>More<br>Services</b><em style="color:#fbbf24">&#8250;</em></span></span>
                 </div>
-                <span class="c-chip"></span>
-                <span class="c-num">&bull;&bull;&bull;&bull; &bull;&bull;&bull;&bull; &bull;&bull;&bull;&bull; 4821</span>
               </div>
             </div>
-
-            <div class="st-sim" aria-hidden="true">
-              <span class="s-pad"></span>
-            </div>
-
+  
           </div>
         </div>
       </div>
@@ -894,7 +935,7 @@
     <div class="wrap">
       <div class="sec-head">
         <h2>Everything in one place.</h2>
-        <p>Five groups of services, all under one account and one balance. No separate accounts, no switching apps.</p>
+        <p>Six groups of services, all under one account and one balance. No separate accounts, no switching apps.</p>
       </div>
       <div class="svc-grid">
           <div class="card">
@@ -904,8 +945,8 @@
           </div>
           <div class="card">
             <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><line x1="2.5" y1="9.8" x2="21.5" y2="9.8"/><line x1="6" y1="14.6" x2="9.8" y2="14.6"/></svg></div>
-            <p class="svc-name">Cards</p>
-            <p class="svc-desc">Gift cards and USD virtual cards, delivered in seconds.</p>
+            <p class="svc-name">Gift Cards</p>
+            <p class="svc-desc">Apple and PlayStation gift cards, delivered in seconds.</p>
           </div>
           <div class="card">
             <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><line x1="2.5" y1="12" x2="21.5" y2="12"/></svg></div>
@@ -918,9 +959,14 @@
             <p class="svc-desc">Pay Airtime, Data, and Electricity bills directly from your balance.</p>
           </div>
           <div class="card">
+            <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 17c1.5-2 2.5-3 3-2s-.5 2 .5 2 1.5-1.5 2.5-1"/></svg></div>
+            <p class="svc-name">Docs &amp; Sign</p>
+            <p class="svc-desc">Edit PDFs, get documents signed and share private files. Free every day.</p>
+          </div>
+          <div class="card">
             <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="2"/></svg></div>
             <p class="svc-name">More Services</p>
-            <p class="svc-desc">Everyday paperwork, handled online. Edit PDFs and get documents signed for free, share private files, send a fax to almost any country, plus a few more tools worth finding.</p>
+            <p class="svc-desc">Invites and tickets for your events, faxes to almost any country, plus a few more tools worth finding.</p>
           </div>
         </div>
       <p class="hero-note" style="text-align:center; margin-top:28px;">All services are subject to our
@@ -1111,7 +1157,6 @@
       <div class="footer-col">
         <p class="footer-head">Explore</p>
         <a href="services.html">Services</a>
-        <a href="usd-virtual-cards.html">USD Virtual Cards</a>
         <a href="tickets.html">Event Tickets</a>
         <a href="about.html">About Us</a>
         <a href="refer.html">Refer &amp; Earn</a>
@@ -1215,7 +1260,7 @@
      Chrome and Edge, a plain fetch everywhere else. Each page is fetched once. */
   if (!document.getElementById('site-header')) return;
   var MAIN = ['index.html','services.html','about.html','refer.html',
-              'contact.html','privacy.html','usd-virtual-cards.html'];
+              'contact.html','privacy.html','tickets.html'];
   function eager(){
     var todo = MAIN.filter(function(p){ return !seen[new URL(p, location.href).pathname]; });
     if (!todo.length) return;

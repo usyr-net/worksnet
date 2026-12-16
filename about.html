@@ -661,7 +661,7 @@
     "width": 192,
     "height": 192
   },
-  "description": "WrksNet provides everyday digital services: gift cards, USD virtual cards, phone numbers, eSIMs, web services, bill pay, PDF tools, fax and letters.",
+  "description": "WrksNet provides everyday digital services: gift cards, phone numbers, eSIMs, web services, bill pay, PDF tools, fax and letters.",
   "email": "contact@wrksnet.com",
   "sameAs": [
     "https://x.com/wrksnet",
@@ -815,7 +815,6 @@
       <div class="footer-col">
         <p class="footer-head">Explore</p>
         <a href="services.html">Services</a>
-        <a href="usd-virtual-cards.html">USD Virtual Cards</a>
         <a href="tickets.html">Event Tickets</a>
         <a href="about.html">About Us</a>
         <a href="refer.html">Refer &amp; Earn</a>
@@ -921,7 +920,7 @@
      Chrome and Edge, a plain fetch everywhere else. Each page is fetched once. */
   if (!document.getElementById('site-header')) return;
   var MAIN = ['index.html','services.html','about.html','refer.html',
-              'contact.html','privacy.html','usd-virtual-cards.html'];
+              'contact.html','privacy.html','tickets.html'];
   function eager(){
     var todo = MAIN.filter(function(p){ return !seen[new URL(p, location.href).pathname]; });
     if (!todo.length) return;
