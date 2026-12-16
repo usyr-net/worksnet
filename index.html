@@ -9,13 +9,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#070d2e">
 <title>WrksNet — Digital Products, Delivered in Seconds</title>
-<meta name="description" content="WrksNet delivers digital products instantly — gift cards, USD virtual cards, phone numbers, eSIMs, web services, bill pay, PDF tools, fax and letters, all in one place.">
+<meta name="description" content="WrksNet delivers digital products instantly — gift cards, USD virtual cards, phone numbers, eSIMs, web services, bill pay, PDF tools, event tickets, fax and letters, all in one place.">
 <meta name="google-site-verification" content="phjoX-05HRzp2Mz59ewG2NMIjCmtCHpPmOtlS_jU1WI">
 <link rel="canonical" href="https://www.wrksnet.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="WrksNet">
 <meta property="og:title" content="WrksNet — Digital Products, Delivered in Seconds">
-<meta property="og:description" content="WrksNet delivers digital products instantly — gift cards, USD virtual cards, phone numbers, eSIMs, web services, bill pay, PDF tools, fax and letters, all in one place.">
+<meta property="og:description" content="WrksNet delivers digital products instantly — gift cards, USD virtual cards, phone numbers, eSIMs, web services, bill pay, PDF tools, event tickets, fax and letters, all in one place.">
 <meta property="og:url" content="https://www.wrksnet.com/">
 <meta property="og:image" content="https://www.wrksnet.com/og-image.jpg">
 <meta property="og:image:width" content="1200">
@@ -423,6 +423,87 @@
   .step h3{ font-size:17px; font-weight:650; margin:0 0 9px; }
   .step p{ font-size:14.5px; color:var(--mist); line-height:1.62; margin:0; }
 
+
+  /* ---------- free every day ---------- */
+  .fe-card{ display:grid; grid-template-columns:.85fr 1.15fr; gap:clamp(26px,4vw,60px); align-items:center;
+    padding:clamp(30px,4vw,52px) clamp(22px,4vw,52px); }
+  .fe-head h2{ font-size:clamp(28px,3.6vw,40px); line-height:1.12; font-weight:700; letter-spacing:-0.9px; margin:0 0 12px; }
+  .fe-head p{ color:var(--mist); font-size:16px; line-height:1.6; margin:0 0 26px; max-width:24em; }
+  .fe-list{ list-style:none; margin:0; padding:0; border-radius:var(--r-md); border:1px solid rgba(255,255,255,0.08);
+    background:rgba(4,7,27,0.35); }
+  .fe-list li{ display:flex; align-items:center; gap:16px; padding:18px 20px; }
+  .fe-list li + li{ border-top:1px solid rgba(255,255,255,0.07); }
+  .fe-list .svc-icon{ flex:none; margin:0; width:42px; height:42px; }
+  .fe-list li > div{ flex:1; min-width:0; }
+  .fe-list b{ display:block; font-size:15.5px; font-weight:650; margin:0 0 3px; }
+  .fe-list span{ display:block; font-size:13px; color:var(--mist); line-height:1.45; }
+  .fe-list em{ flex:none; font-style:normal; font-family:'JetBrains Mono',monospace; font-size:10.5px; letter-spacing:1.3px;
+    text-transform:uppercase; color:var(--mint); border:1px solid var(--mint-line); background:rgba(110,240,189,0.06);
+    padding:6px 10px; border-radius:999px; white-space:nowrap; }
+  .fe-btn-m{ display:none; }
+  @media (max-width:860px){
+    .fe-card{ grid-template-columns:1fr; }
+    .fe-head{ text-align:center; } .fe-head .eyebrow{ margin:0 auto 18px; } .fe-head p{ margin:0 auto; }
+    .fe-btn{ display:none; } .fe-btn-m{ display:inline-flex; justify-self:center; }
+  }
+  @media (max-width:420px){
+    .fe-list li{ padding:16px 14px; gap:12px; flex-wrap:wrap; }
+    .fe-list li > div{ flex-basis:calc(100% - 60px); }
+    .fe-list em{ margin-left:54px; font-size:10px; }
+  }
+
+  /* ---------- events spotlight ---------- */
+  .ev-box{ display:grid; grid-template-columns:1.05fr .95fr; gap:clamp(26px,4vw,56px); align-items:center;
+    padding:clamp(30px,4vw,54px) clamp(22px,4vw,54px); }
+  .ev-box h2{ font-size:clamp(26px,3.4vw,38px); line-height:1.14; font-weight:700; letter-spacing:-0.9px; margin:0 0 14px; }
+  .ev-box .ev-lede{ color:var(--mist); font-size:16px; line-height:1.65; margin:0 0 22px; max-width:30em; }
+  .ev-pts{ list-style:none; padding:0; margin:0 0 28px; display:flex; flex-direction:column; gap:11px; }
+  .ev-pts li{ display:flex; gap:11px; align-items:flex-start; font-size:14.5px; line-height:1.5; }
+  .ev-pts li i{ flex:none; width:20px; height:20px; border-radius:50%; margin-top:1px; background:rgba(102,255,255,0.1);
+    border:1px solid rgba(102,255,255,0.35); position:relative; }
+  .ev-pts li i::after{ content:''; position:absolute; left:6px; top:3px; width:5px; height:9px; border:solid var(--cyan); border-width:0 2px 2px 0; transform:rotate(45deg); }
+  .ev-pts b{ font-weight:650; }
+  .ev-vis{ position:relative; height:330px; }
+  .ev-inv{ position:absolute; left:0; top:10px; width:68%; padding:18px; border-radius:20px; transform:rotate(-5deg);
+    background:linear-gradient(150deg,#3b2a9a,#893bcc 60%,#0f6f86); box-shadow:0 30px 60px -30px rgba(0,0,0,.8); }
+  .ev-inv small{ font-family:'JetBrains Mono',monospace; font-size:10px; letter-spacing:1.6px; opacity:.85; }
+  .ev-inv b{ display:block; font-size:18px; margin:8px 0 4px; }
+  .ev-inv span{ font-size:12.5px; opacity:.9; }
+  .ev-inv .ev-rsvp{ display:flex; gap:6px; margin-top:14px; }
+  .ev-inv .ev-rsvp em{ font-style:normal; font-size:11.5px; font-weight:600; padding:5px 10px; border-radius:999px; background:rgba(4,6,26,.35); }
+  .ev-tk{ position:absolute; right:0; bottom:0; width:62%; border-radius:20px; background:#fff; color:#09103d; padding:16px 16px 14px;
+    transform:rotate(4deg); box-shadow:0 34px 70px -30px rgba(0,0,0,.9); text-align:center; }
+  .ev-tk::before,.ev-tk::after{ content:''; position:absolute; top:58px; width:18px; height:18px; border-radius:50%; background:#0b1236; }
+  .ev-tk::before{ left:-9px; } .ev-tk::after{ right:-9px; }
+  .ev-tk small{ display:block; font-family:'JetBrains Mono',monospace; font-size:9.5px; letter-spacing:1.6px; color:#5a6390; }
+  .ev-tk b{ display:block; font-size:15px; margin:3px 0 10px; }
+  .ev-tk .ev-qr{ width:104px; height:104px; margin:6px auto 0; border-top:2px dashed #d7dbef; padding-top:10px; box-sizing:content-box; }
+  .ev-tk .ev-qr svg{ width:104px; height:104px; display:block; }
+  .ev-tk .ev-ok{ display:inline-block; margin-top:10px; font-size:11.5px; font-weight:700; padding:5px 11px; border-radius:999px; background:#dcfce7; color:#15803d; }
+  .ev-sale ~ .ev-tk{ width:52%; } .ev-sale{ position:absolute; left:0; top:10px; width:66%; padding:18px; border-radius:20px; transform:rotate(-5deg);
+    background:linear-gradient(150deg,#13235f,#2b3a99 55%,#0f6f86); box-shadow:0 30px 60px -30px rgba(0,0,0,.8); }
+  .ev-sale small{ font-family:'JetBrains Mono',monospace; font-size:10px; letter-spacing:1.6px; opacity:.85; }
+  .ev-sale > b{ display:block; font-size:14px; font-weight:600; margin:6px 0 12px; opacity:.95; }
+  .ev-tt{ display:flex; gap:10px; font-size:13px; padding:7px 0; border-top:1px solid rgba(255,255,255,.14); }
+  .ev-tt em{ font-style:normal; font-weight:700; }
+  .ev-sale .ev-sold{ width:46%; } .ev-sold{ height:6px; border-radius:6px; background:rgba(255,255,255,.15); margin-top:10px; overflow:hidden; }
+  .ev-sold i{ display:block; height:100%; background:linear-gradient(90deg,#66ffff,#b36bff); }
+  .ev-sl{ display:block; font-size:11px; opacity:.8; margin-top:6px; }
+  .ev-inv-big{ width:64%; }
+  .ev-btns{ display:flex; gap:6px; margin-top:14px; }
+  .ev-btns em{ font-style:normal; font-size:12px; font-weight:600; padding:6px 12px; border-radius:999px; background:rgba(4,6,26,.35); }
+  .ev-btns em.on{ background:#fff; color:#3b2a9a; }
+  .ev-list{ position:absolute; right:0; bottom:0; width:60%; border-radius:20px; background:#fff; color:#09103d; padding:16px;
+    transform:rotate(4deg); box-shadow:0 34px 70px -30px rgba(0,0,0,.9); }
+  .ev-list small{ display:block; font-family:'JetBrains Mono',monospace; font-size:9.5px; letter-spacing:1.6px; color:#5a6390; margin-bottom:6px; }
+  .ev-row{ display:flex; justify-content:space-between; align-items:center; font-size:13px; padding:7px 0; border-bottom:1px solid #eceef8; }
+  .ev-row b{ font-weight:600; }
+  .ev-row em{ font-style:normal; font-size:11px; font-weight:700; padding:3px 9px; border-radius:999px; }
+  .ev-row em.y{ background:#dcfce7; color:#15803d; } .ev-row em.m{ background:#fef3c7; color:#a16207; }
+  .ev-tot{ font-size:12px; font-weight:700; margin-top:9px; color:#3b2a9a; }
+  .fe-more{ color:var(--cyan); text-decoration:none; font-weight:600; white-space:nowrap; }
+  @media (max-width:860px){ .ev-box{ grid-template-columns:1fr; } .ev-vis{ height:300px; max-width:380px; width:100%; margin:0 auto; } }
+
   /* ---------- bands ---------- */
   .band{
     position:relative; overflow:hidden; border-radius:var(--r-lg);
@@ -688,7 +769,7 @@
     "width": 192,
     "height": 192
   },
-  "description": "WrksNet provides everyday digital services: gift cards, USD virtual cards, phone numbers, eSIMs, web services, bill pay, PDF tools, fax and letters.",
+  "description": "WrksNet provides everyday digital services: gift cards, USD virtual cards, phone numbers, eSIMs, web services, bill pay, PDF tools, event tickets, fax and letters.",
   "email": "contact@wrksnet.com",
   "sameAs": [
     "https://x.com/wrksnet",
@@ -839,11 +920,35 @@
           <div class="card">
             <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="2"/></svg></div>
             <p class="svc-name">More Services</p>
-            <p class="svc-desc">Everyday paperwork, handled online. Edit and convert PDFs for free, print shipping labels for your parcels, send a fax to almost any country, plus a few more tools worth finding.</p>
+            <p class="svc-desc">Everyday paperwork, handled online. Edit PDFs and get documents signed for free, share private files, send a fax to almost any country, plus a few more tools worth finding.</p>
           </div>
         </div>
       <p class="hero-note" style="text-align:center; margin-top:28px;">All services are subject to our
         <a href="privacy.html" style="color:var(--mist);">Acceptable Use Policy</a>.</p>
+    </div>
+  </section>
+
+
+  <hr class="rule">
+
+  <!-- free every day -->
+  <section class="sec">
+    <div class="wrap">
+      <div class="glass fe-card">
+        <div class="fe-head">
+          <p class="eyebrow"><i></i>On the house</p>
+          <h2>Free, <span class="grad">every day.</span></h2>
+          <p>Everyday tools you can use at no cost. Just sign in.</p>
+          <a class="btn btn-main fe-btn" href="https://my.wrksnet.com/login">Try them free <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        </div>
+        <ul class="fe-list">
+          <li><div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg></div><div><b>PDF Tools</b><span>Merge, compress, convert and create.</span></div><em>5 free daily</em></li>
+          <li><div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18c3-6 5-9 6-7s-2 7 0 6 3-5 4-4 1 3 3 2M4 21h16"/></svg></div><div><b>E-Signatures</b><span>Get any PDF signed online.</span></div><em>5 free daily</em></li>
+          <li><div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div><div><b>One-Time Share</b><span>A private note or file that opens once.</span></div><em>5 free daily</em></li>
+          <li><div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16M9 15l2 2 4-4"/></svg></div><div><b>Invites</b><span>Invite links for your parties or meetings.</span></div><em>Always free</em></li>
+        </ul>
+        <a class="btn btn-main fe-btn-m" href="https://my.wrksnet.com/login">Try them free <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+      </div>
     </div>
   </section>
 
@@ -884,6 +989,33 @@
             <p>Pick a service from the menu and it is delivered to you on the spot.</p>
           </div>
         </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- tickets -->
+  <section class="sec" style="padding-top:0;">
+    <div class="wrap">
+      <div class="glass ev-box">
+        <div>
+          <p class="eyebrow"><i></i>New · Event Tickets</p>
+          <h2>Selling tickets? <span class="grad">We've got the gate.</span></h2>
+          <p class="ev-lede">Sell and manage tickets for your shows, parties and concerts.</p>
+          <ul class="ev-pts">
+            <li><i></i><span><b>Your ticket page.</b> Share it on WhatsApp, Instagram or anywhere.</span></li>
+            <li><i></i><span><b>QR tickets.</b> Every buyer gets theirs by email.</span></li>
+            <li><i></i><span><b>At the door.</b> Scan tickets from any phone, and get paid after your event.</span></li>
+          </ul>
+          <div class="btn-row">
+            <a class="btn btn-main" href="https://my.wrksnet.com/login">Start selling <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+            <a class="btn btn-soft" href="tickets.html">How it works</a>
+          </div>
+        </div>
+        <div class="ev-vis" aria-hidden="true"><div class="ev-sale"><small>NEON NIGHTS PARTY</small><b>Sat, 23 Jan · 8:00 PM</b>
+            <div class="ev-tt"><span>Regular</span><em>48 left</em></div><div class="ev-tt"><span>VIP</span><em>6 left</em></div>
+            <div class="ev-sold"><i style="width:72%"></i></div><span class="ev-sl">72% sold</span></div>
+          <div class="ev-tk"><small>VIP · 1 OF 2</small><b>Neon Nights</b><div class="ev-qr"><svg viewBox="0 0 31 31" class="segno"><path fill="#fff" d="M0 0h31v31h-31z"/><path class="qrline" stroke="#09103d" d="M1 1.5h7m2 0h2m3 0h1m3 0h1m3 0h7m-29 1h1m5 0h1m3 0h3m1 0h2m1 0h1m1 0h1m2 0h1m5 0h1m-29 1h1m1 0h3m1 0h1m1 0h1m4 0h2m1 0h3m1 0h1m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m3 0h1m1 0h1m1 0h1m1 0h1m3 0h1m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m1 0h7m1 0h3m3 0h1m1 0h3m1 0h1m-29 1h1m5 0h1m1 0h2m1 0h1m1 0h1m2 0h2m1 0h1m2 0h1m5 0h1m-29 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-17 1h1m1 0h1m1 0h2m1 0h2m-20 1h1m2 0h1m1 0h1m1 0h1m1 0h6m1 0h1m1 0h3m1 0h2m1 0h1m-26 1h1m2 0h2m1 0h3m1 0h3m1 0h1m1 0h1m4 0h3m1 0h3m-29 1h1m2 0h4m3 0h3m5 0h1m2 0h1m2 0h2m2 0h1m-26 1h1m1 0h1m1 0h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h3m2 0h2m1 0h2m-25 1h3m3 0h2m3 0h1m1 0h1m1 0h1m3 0h1m4 0h1m-27 1h1m1 0h2m1 0h1m2 0h2m1 0h3m6 0h1m1 0h1m1 0h1m1 0h1m-28 1h1m1 0h1m2 0h3m2 0h1m2 0h5m1 0h1m3 0h1m3 0h1m-29 1h1m1 0h1m1 0h2m1 0h2m1 0h1m2 0h1m3 0h1m1 0h2m1 0h2m1 0h1m1 0h1m-28 1h3m2 0h2m2 0h1m1 0h5m1 0h1m1 0h1m7 0h2m-29 1h1m3 0h1m9 0h1m1 0h1m5 0h3m1 0h1m1 0h1m-26 1h12m1 0h1m1 0h1m1 0h1m3 0h1m3 0h1m-27 1h2m4 0h2m1 0h1m2 0h1m2 0h2m1 0h1m2 0h1m3 0h1m-28 1h2m4 0h6m3 0h3m1 0h7m1 0h2m-21 1h3m1 0h1m1 0h3m3 0h1m3 0h1m1 0h1m1 0h1m-29 1h7m3 0h1m2 0h1m1 0h1m3 0h2m1 0h1m1 0h1m3 0h1m-29 1h1m5 0h1m2 0h2m1 0h3m1 0h5m3 0h2m-26 1h1m1 0h3m1 0h1m1 0h2m1 0h2m2 0h1m2 0h7m-25 1h1m1 0h3m1 0h1m3 0h1m2 0h2m3 0h1m4 0h1m3 0h1m-28 1h1m1 0h3m1 0h1m2 0h3m1 0h1m1 0h2m2 0h3m4 0h3m-29 1h1m5 0h1m1 0h3m4 0h3m2 0h1m2 0h1m1 0h1m1 0h2m-29 1h7m2 0h2m2 0h1m3 0h1m2 0h3m1 0h2m1 0h1"/></svg></div><span class="ev-ok">✓ Checked in</span></div></div>
       </div>
     </div>
   </section>
@@ -980,6 +1112,7 @@
         <p class="footer-head">Explore</p>
         <a href="services.html">Services</a>
         <a href="usd-virtual-cards.html">USD Virtual Cards</a>
+        <a href="tickets.html">Event Tickets</a>
         <a href="about.html">About Us</a>
         <a href="refer.html">Refer &amp; Earn</a>
         <a href="services.html#testimonials">Testimonials</a>
