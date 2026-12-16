@@ -493,7 +493,7 @@
 
     /* ---------- hero: the WRKSNET app on a phone (built in HTML, so it stays crisp) ---------- */
     .app-stage{ padding-bottom:0 !important; justify-content:flex-end !important; }
-    .v-app{ aspect-ratio:auto !important; width:100%; height:clamp(440px,40vw,512px); display:flex; justify-content:center; align-items:flex-start; }
+    .v-app{ aspect-ratio:auto !important; width:100%; height:clamp(400px,36vw,462px); display:flex; justify-content:center; align-items:flex-start; }
     .v-app > .dev{ position:relative; }
     .dev{ width:300px; flex:none; aspect-ratio:300/628; padding:9px; border-radius:52px;
       background:linear-gradient(145deg,#4a4e5c 0%,#202330 34%,#2f3342 60%,#14161f 100%);
@@ -534,8 +534,9 @@
     .a-esim{ background:linear-gradient(150deg,#7ef3ee,#1f9b9b); --c:#2dd4bf; } .a-phone{ background:linear-gradient(150deg,#6ee7a0,#16a34a); --c:#4ade80; }
     .a-gift{ background:linear-gradient(150deg,#f9a8d4,#be185d); --c:#f472b6; } .a-web{ background:linear-gradient(150deg,#5eead4,#0f766e); --c:#2dd4bf; }
     .a-docs{ background:linear-gradient(150deg,#93c5fd,#1d4ed8); --c:#60a5fa; } .a-more{ background:linear-gradient(150deg,#fde68a,#d97706); --c:#fbbf24; }
-    @media (max-width:860px){ .v-app{ height:500px; } }
-    @media (max-width:420px){ .v-app{ height:478px; } .dev{ width:286px; } }
+    .v-app .dev{ zoom:.9; }
+    @media (max-width:860px){ .v-app{ height:452px; } }
+    @media (max-width:420px){ .v-app{ height:432px; } .dev{ width:286px; } }
   
   @media (max-width:860px){ .still{ max-width:360px; margin:0 auto; } }
   @media (max-width:420px){ .still{ max-width:300px; } .c-num{ font-size:11px; letter-spacing:1.8px; } }
@@ -759,6 +760,7 @@
         <p class="footer-head">Explore</p>
         <a href="services.html">Services</a>
         <a href="tickets.html">Event Tickets</a>
+        <a href="free-tools.html">Free Tools</a>
         <a href="about.html">About Us</a>
         <a href="refer.html">Refer &amp; Earn</a>
         <a href="services.html#testimonials">Testimonials</a>
