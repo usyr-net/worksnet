@@ -46,17 +46,9 @@
   .ab-gap, .sec-head.ab-gap{ margin-top:clamp(56px,7vw,84px); }
   .ab-pgrid{ display:grid; grid-template-columns:repeat(6,1fr); gap:16px; }
   .ab-pgrid .ab-p{ grid-column:span 2; } .ab-pgrid .ab-p:nth-child(4){ grid-column:2 / span 2; }
-  .ab-co{ max-width:760px; margin:0 auto; padding:clamp(26px,3.4vw,40px); }
-  .ab-co h2{ font-size:clamp(20px,2.4vw,24px); margin:0 0 6px; letter-spacing:-.4px; }
-  .ab-co > p{ color:var(--mist); margin:0 0 20px; font-size:15px; }
-  .ab-co dl{ margin:0; }
-  .ab-co dl div{ display:grid; grid-template-columns:170px 1fr; gap:16px; padding:14px 0; border-top:1px solid rgba(255,255,255,.08); }
-  .ab-co dt{ font-family:'JetBrains Mono',monospace; font-size:11.5px; letter-spacing:1.4px; text-transform:uppercase; color:var(--mist); padding-top:2px; }
-  .ab-co dd{ margin:0; font-size:15.5px; line-height:1.5; }
-  .ab-co dd a{ color:var(--cyan); text-decoration:none; }
   @media (max-width:980px){ .ab-pgrid{ grid-template-columns:1fr 1fr; } .ab-pgrid .ab-p, .ab-pgrid .ab-p:nth-child(4){ grid-column:auto; } }
   @media (max-width:860px){ .ab-belief{ grid-template-columns:1fr; } }
-  @media (max-width:560px){ .ab-pgrid{ grid-template-columns:1fr; } .ab-co dl div{ grid-template-columns:1fr; gap:4px; } }
+  @media (max-width:560px){ .ab-pgrid{ grid-template-columns:1fr; } }
   .band-close .btn{ min-width:230px; justify-content:center; }
   @media (max-width:560px){ .band-close .btn{ width:100%; min-width:0; } }
 </style>
@@ -772,6 +764,7 @@
         <div>
           <p>Too many services make you wait: approval queues, extra steps and orders that turn up the next working day.</p>
           <p>WRKSNET was built the other way round. Choose what you need, pay from your balance, and it&rsquo;s delivered straight away, any hour of the day.</p>
+          <p>WRKSNET LIMITED is registered in Nigeria and serves customers worldwide. Questions? Write to us at <a href="mailto:support@wrksnet.com">support@wrksnet.com</a>.</p>
         </div>
       </div>
 
@@ -807,14 +800,6 @@
             <p class="svc-name">More Services</p>
             <p class="svc-desc">Invites and tickets for your events, faxes to almost any country, plus a few more tools worth finding.</p>
           </div>
-      </div>
-
-      <div class="ab-gap">
-        <div class="glass ab-co">
-          <h2>Company details</h2>
-          <p>The facts about who runs WRKSNET.</p>
-          <dl><div><dt>Company</dt><dd>WRKSNET LIMITED</dd></div><div><dt>Registered in</dt><dd>Nigeria</dd></div><div><dt>Serving</dt><dd>Customers worldwide</dd></div><div><dt>Where to find us</dt><dd>Our web app at my.wrksnet.com and our Telegram bot</dd></div><div><dt>Payments</dt><dd>Processed by licensed payment providers</dd></div><div><dt>Contact</dt><dd><a href="mailto:support@wrksnet.com">support@wrksnet.com</a></dd></div></dl>
-        </div>
       </div>
 
       <div class="sec-head center ab-gap"><h2>How we work.</h2></div>
