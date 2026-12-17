@@ -715,7 +715,7 @@
   .hero-card .btn-row[style*="column"]{ flex-direction:row !important; }
   /* text pages: one centred reading column */
   .page-head, .article{ margin-left:auto !important; margin-right:auto !important; }
-  .page-head .eyebrow{ margin-left:0 !important; margin-right:0 !important; }
+  .page-head:not(.center) .eyebrow{ margin-left:0 !important; margin-right:0 !important; }
   .page-head h1{ font-size:clamp(46px,4vw,60px); letter-spacing:-1.8px; }
   .article p, .article li{ font-size:16.5px; line-height:1.75; }
 }
