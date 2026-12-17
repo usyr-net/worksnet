@@ -7,13 +7,13 @@
 <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>About Us — WrksNet</title>
+<title>About Us — WRKSNET</title>
 <meta name="description" content="WRKSNET is a digital services company: phone numbers and eSIMs, gift cards, web services, bill pay, documents and e-signatures, delivered in seconds from one account.">
 <meta name="robots" content="noindex,follow">
 <link rel="canonical" href="https://www.wrksnet.com/about.html">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="WrksNet">
-<meta property="og:title" content="About Us — WrksNet">
+<meta property="og:site_name" content="WRKSNET">
+<meta property="og:title" content="About Us — WRKSNET">
 <meta property="og:description" content="WRKSNET is a digital services company: phone numbers and eSIMs, gift cards, web services, bill pay, documents and e-signatures, delivered in seconds from one account.">
 <meta property="og:url" content="https://www.wrksnet.com/about.html">
 <meta property="og:image" content="https://www.wrksnet.com/og-image.jpg">
@@ -668,7 +668,7 @@
   "@context": "https://schema.org",
   "@type": "Organization",
   "@id": "https://www.wrksnet.com/#organization",
-  "name": "WrksNet",
+  "name": "WRKSNET",
   "alternateName": "WRKSNET",
   "legalName": "WRKSNET",
   "url": "https://www.wrksnet.com/",
@@ -678,7 +678,7 @@
     "width": 192,
     "height": 192
   },
-  "description": "WrksNet provides everyday digital services: gift cards, phone numbers, eSIMs, web services, bill pay, PDF tools, fax and letters.",
+  "description": "WRKSNET provides everyday digital services: gift cards, phone numbers, eSIMs, web services, bill pay, PDF tools, fax and letters.",
   "email": "contact@wrksnet.com",
   "sameAs": [
     "https://x.com/wrksnet",
@@ -700,13 +700,47 @@
 }
 </script>
 
+<style id="desk-hero">
+@media (min-width:1024px){
+  /* page heroes: no box, bigger type */
+  .hero-card{ background:none; border:0; box-shadow:none; padding-left:0; padding-right:0; border-radius:0; -webkit-backdrop-filter:none; backdrop-filter:none; overflow:visible; }
+  .hero-card::before, .hero-card::after{ display:none; }
+  .hero-card h1{ font-size:clamp(48px,4.4vw,66px); line-height:1.04; letter-spacing:-2px; }
+  .hero-card .lede, .hero-card > p:not(.eyebrow){ font-size:18.5px; }
+}
+</style>
+<style id="desk">
+@media (min-width:1024px){
+  :root{ --maxw:1200px; }
+  .dnav{ display:flex; align-items:center; gap:4px; margin:0 auto; }
+  .dnav a{ color:var(--mist); text-decoration:none; font-size:14.5px; font-weight:500; padding:9px 14px; border-radius:999px; transition:color .18s, background .18s; }
+  .dnav a:hover{ color:#fff; background:rgba(255,255,255,.05); }
+  .dnav a[aria-current="page"]{ color:#fff; background:rgba(102,255,255,.08); }
+  .nav{ display:none; }
+  .login-btn{ font-family:inherit; text-transform:none; letter-spacing:0; font-size:14.5px; font-weight:600; color:#fff; background:none; border-color:transparent; padding:10px 14px; }
+  .login-btn svg{ display:none; }
+  .login-btn:hover{ background:rgba(255,255,255,.05); border-color:transparent; transform:none; }
+  .hdr-cta{ display:inline-flex; align-items:center; gap:8px; text-decoration:none; font-size:14.5px; font-weight:650; color:#080b16; padding:10px 18px; border-radius:999px; background:linear-gradient(100deg,var(--cyan),var(--violet)); box-shadow:0 10px 26px -12px rgba(102,255,255,.6); transition:transform .18s, box-shadow .18s; }
+  .hdr-cta:hover{ transform:translateY(-1px); box-shadow:0 14px 30px -12px rgba(102,255,255,.75); }
+  .hdr-cta svg{ width:15px; height:15px; }
+  .sec-head h2{ font-size:clamp(34px,3.2vw,46px); letter-spacing:-1.3px; }
+  .sec-head p{ font-size:17px; }
+  .hero-card .btn-row[style*="column"]{ flex-direction:row !important; }
+  /* text pages: one centred reading column */
+  .page-head, .article{ margin-left:auto !important; margin-right:auto !important; }
+  .page-head .eyebrow{ margin-left:0 !important; margin-right:0 !important; }
+  .page-head h1{ font-size:clamp(46px,4vw,60px); letter-spacing:-1.8px; }
+  .article p, .article li{ font-size:16.5px; line-height:1.75; }
+}
+@media (max-width:1023px){ .dnav, .hdr-cta{ display:none; } }
+</style>
 </head>
 <body>
 
 <div class="verify-bar">
   <div class="verify-row">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.6 4.5 5.6v5.8c0 4.6 3.1 8.5 7.5 9.9 4.4-1.4 7.5-5.3 7.5-9.9V5.6L12 2.6Z"/><polyline points="8.8 11.8 11.1 14.1 15.2 9.6"/></svg>
-    <span>You&rsquo;re on the official WrksNet site &mdash; <b>wrksnet.com</b></span>
+    <span>You&rsquo;re on the official WRKSNET site &mdash; <b>wrksnet.com</b></span>
   </div>
 </div>
 
@@ -720,11 +754,13 @@
 <header id="site-header" data-turbo-permanent>
   <div class="header-row">
     <a class="brand" href="index.html">
-      <img class="brand-mark" src="logo.png" alt="WrksNet logo">
+      <img class="brand-mark" src="logo.png" alt="WRKSNET logo">
       <span class="brand-name">WRKS<span class="accent">NET</span></span>
     </a>
+    <nav class="dnav" aria-label="Main"><a href="services.html">Services</a><a href="free-tools.html">Free Tools</a><a href="tickets.html">Tickets</a><a href="refer.html">Refer &amp; Earn</a><a href="contact.html">Contact</a></nav>
     <div class="header-right">
       <a class="login-btn" href="https://my.wrksnet.com/login"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><polyline points="10 17 15 12 10 7"/><line x1="15" y1="12" x2="3" y2="12"/></svg> Log in</a>
+        <a class="hdr-cta" href="https://my.wrksnet.com/login">Get started <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
         <nav class="nav">
           <button class="nav-btn" id="navBtn" type="button" aria-expanded="false" aria-controls="navMenu" aria-label="Open menu">
             <span class="nav-ico" aria-hidden="true"><span></span><span></span><span></span></span>
@@ -798,7 +834,7 @@
           <div class="card">
             <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="2"/></svg></div>
             <p class="svc-name">More Services</p>
-            <p class="svc-desc">Invites and tickets for your events, faxes to almost any country, plus a few more tools worth finding.</p>
+            <p class="svc-desc">Plenty more useful tools, all in one place, with new ones added all the time.</p>
           </div>
       </div>
 
@@ -827,7 +863,7 @@
     <div class="footer-grid">
       <div>
         <div class="footer-brand">
-          <img class="brand-mark" src="logo.png" alt="WrksNet logo">
+          <img class="brand-mark" src="logo.png" alt="WRKSNET logo">
           <span class="brand-name">WRKS<span class="accent">NET</span></span>
         </div>
         <p class="footer-tagline">Built for scale. Delivered in seconds.</p>
@@ -868,7 +904,7 @@
 
 
 <script>
-/* WrksNet runtime. Turbo re-runs body scripts on every page swap, so the year is
+/* WRKSNET runtime. Turbo re-runs body scripts on every page swap, so the year is
    set each time and everything that adds listeners is guarded to run once per tab. */
 (function(){
   var y = document.getElementById('year');

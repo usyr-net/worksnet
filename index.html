@@ -7,14 +7,14 @@
 <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>WrksNet — Digital Products, Delivered in Seconds</title>
-<meta name="description" content="WrksNet delivers digital products instantly — gift cards, phone numbers, eSIMs, web services, bill pay, PDF tools, event tickets, fax and letters, all in one place.">
+<title>WRKSNET — Digital Products, Delivered in Seconds</title>
+<meta name="description" content="WRKSNET delivers digital products instantly — gift cards, phone numbers, eSIMs, web services, bill pay, PDF tools, event tickets, fax and letters, all in one place.">
 <meta name="google-site-verification" content="phjoX-05HRzp2Mz59ewG2NMIjCmtCHpPmOtlS_jU1WI">
 <link rel="canonical" href="https://www.wrksnet.com/">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="WrksNet">
-<meta property="og:title" content="WrksNet — Digital Products, Delivered in Seconds">
-<meta property="og:description" content="WrksNet delivers digital products instantly — gift cards, phone numbers, eSIMs, web services, bill pay, PDF tools, event tickets, fax and letters, all in one place.">
+<meta property="og:site_name" content="WRKSNET">
+<meta property="og:title" content="WRKSNET — Digital Products, Delivered in Seconds">
+<meta property="og:description" content="WRKSNET delivers digital products instantly — gift cards, phone numbers, eSIMs, web services, bill pay, PDF tools, event tickets, fax and letters, all in one place.">
 <meta property="og:url" content="https://www.wrksnet.com/">
 <meta property="og:image" content="https://www.wrksnet.com/og-image.jpg">
 <meta property="og:image:width" content="1200">
@@ -810,7 +810,7 @@
   "@context": "https://schema.org",
   "@type": "Organization",
   "@id": "https://www.wrksnet.com/#organization",
-  "name": "WrksNet",
+  "name": "WRKSNET",
   "alternateName": "WRKSNET",
   "legalName": "WRKSNET",
   "url": "https://www.wrksnet.com/",
@@ -820,7 +820,7 @@
     "width": 192,
     "height": 192
   },
-  "description": "WrksNet provides everyday digital services: gift cards, phone numbers, eSIMs, web services, bill pay, PDF tools, event tickets, fax and letters.",
+  "description": "WRKSNET provides everyday digital services: gift cards, phone numbers, eSIMs, web services, bill pay, PDF tools, event tickets, fax and letters.",
   "email": "contact@wrksnet.com",
   "sameAs": [
     "https://x.com/wrksnet",
@@ -842,13 +842,73 @@
 }
 </script>
 
+<style id="desk">
+
+  .svc-card{ display:block; color:inherit; text-decoration:none; }
+  .svc-go, .sec-link{ display:none; }
+@media (min-width:1024px){
+  .sec{ padding:clamp(88px,8vw,120px) 0; }
+  #services .sec-head{ max-width:none; display:grid; grid-template-columns:1fr auto; grid-template-areas:"h l" "p l"; column-gap:40px; align-items:end; }
+  #services .sec-head h2{ grid-area:h; font-size:clamp(38px,3.4vw,48px); letter-spacing:-1.4px; }
+  #services .sec-head p{ grid-area:p; max-width:34em; }
+  .sec-link{ grid-area:l; display:inline-flex; align-items:center; gap:8px; color:var(--cyan); font-weight:600; font-size:15px; text-decoration:none; padding:11px 18px; border-radius:999px; border:1px solid rgba(102,255,255,.3); transition:background .18s, border-color .18s; }
+  .sec-link:hover{ background:rgba(102,255,255,.08); border-color:rgba(102,255,255,.6); }
+  .sec-link svg{ width:16px; height:16px; }
+  .svc-grid{ gap:18px; }
+  .svc-card{ position:relative; padding:30px 28px 26px; min-height:236px; display:flex; flex-direction:column; }
+  .svc-card .svc-icon{ width:50px; height:50px; border-radius:14px; margin-bottom:22px; }
+  .svc-card .svc-name{ font-size:18.5px; margin-bottom:8px; }
+  .svc-card .svc-desc{ font-size:15px; line-height:1.6; }
+  .svc-go{ display:inline-flex; align-items:center; gap:7px; margin-top:auto; padding-top:18px; color:var(--cyan); font-size:14px; font-weight:600; opacity:0; transform:translateY(4px); transition:opacity .2s, transform .2s; }
+  .svc-go svg{ width:15px; height:15px; transition:transform .2s; }
+  .svc-card:hover .svc-go{ opacity:1; transform:none; } .svc-card:hover .svc-go svg{ transform:translateX(3px); }
+  .sec-head h2{ font-size:clamp(34px,3.2vw,46px); letter-spacing:-1.3px; }
+  .sec-head p{ font-size:17px; }
+  /* steps: numbered timeline */
+  .steps{ position:relative; gap:44px; }
+  .steps::before{ content:''; position:absolute; top:18px; left:19px; right:calc((100% - 88px) / 3 - 19px); height:1px; background:linear-gradient(90deg,rgba(102,255,255,.5),rgba(137,59,204,.5)); }
+  .step-n{ position:relative; z-index:1; width:38px; height:38px; font-size:14px; margin-bottom:22px; box-shadow:0 0 0 6px rgba(10,15,43,1); }
+  .step h3{ font-size:19px; } .step p{ font-size:15.5px; }
+  /* security cards line up with the rest of the page */
+  .secu-grid{ max-width:none; gap:18px; } .secu{ padding:32px 28px 26px; }
+}
+@media (min-width:1024px){
+  :root{ --maxw:1200px; }
+  /* header: real desktop nav */
+  .dnav{ display:flex; align-items:center; gap:4px; margin:0 auto; }
+  .dnav a{ color:var(--mist); text-decoration:none; font-size:14.5px; font-weight:500; padding:9px 14px; border-radius:999px; transition:color .18s, background .18s; }
+  .dnav a:hover{ color:#fff; background:rgba(255,255,255,.05); }
+  .nav{ display:none; }
+  .login-btn{ font-family:inherit; text-transform:none; letter-spacing:0; font-size:14.5px; font-weight:600; color:#fff; background:none; border-color:transparent; padding:10px 14px; }
+  .login-btn svg{ display:none; }
+  .login-btn:hover{ background:rgba(255,255,255,.05); border-color:transparent; transform:none; }
+  .hdr-cta{ display:inline-flex; align-items:center; gap:8px; text-decoration:none; font-size:14.5px; font-weight:650; color:#080b16; padding:10px 18px; border-radius:999px; background:linear-gradient(100deg,var(--cyan),var(--violet)); box-shadow:0 10px 26px -12px rgba(102,255,255,.6); transition:transform .18s, box-shadow .18s; }
+  .hdr-cta:hover{ transform:translateY(-1px); box-shadow:0 14px 30px -12px rgba(102,255,255,.75); }
+  .hdr-cta svg{ width:15px; height:15px; }
+  /* hero: unboxed headline, free-floating phone */
+  .hero{ padding:clamp(84px,7vw,118px) 0 clamp(64px,6vw,96px); }
+  .hero-grid{ grid-template-columns:1.3fr .7fr !important; gap:clamp(32px,4vw,64px); }
+  .hero-card{ background:none; border:0; box-shadow:none; padding:0; border-radius:0; -webkit-backdrop-filter:none; backdrop-filter:none; overflow:visible; }
+  .hero-card::before, .hero-card::after{ display:none; }
+  .hero-card h1{ font-size:clamp(52px,4.5vw,68px); line-height:1.03; letter-spacing:-2.2px; margin-bottom:24px; }
+  .hero-card .lede{ font-size:19px; max-width:30em; margin:0 0 36px !important; }
+  .hero-card .btn{ padding-left:28px; padding-right:28px; }
+  .hero-card + .qsp{ margin-top:40px; }
+  .phone-stage{ background:none; border:0; box-shadow:none; -webkit-backdrop-filter:none; backdrop-filter:none; overflow:visible; padding:0; }
+  .phone-stage::after{ display:none; }
+  .phone-stage::before{ width:560px; filter:blur(90px); opacity:.9; }
+  .v-app{ -webkit-mask-image:linear-gradient(#000 74%,transparent 100%); mask-image:linear-gradient(#000 74%,transparent 100%); height:clamp(470px,38vw,540px) !important; }
+  .v-app .dev{ zoom:1 !important; }
+}
+@media (max-width:1023px){ .dnav, .hdr-cta{ display:none; } }
+</style>
 </head>
 <body>
 
 <div class="verify-bar">
   <div class="verify-row">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.6 4.5 5.6v5.8c0 4.6 3.1 8.5 7.5 9.9 4.4-1.4 7.5-5.3 7.5-9.9V5.6L12 2.6Z"/><polyline points="8.8 11.8 11.1 14.1 15.2 9.6"/></svg>
-    <span>You&rsquo;re on the official WrksNet site &mdash; <b>wrksnet.com</b></span>
+    <span>You&rsquo;re on the official WRKSNET site &mdash; <b>wrksnet.com</b></span>
   </div>
 </div>
 
@@ -862,11 +922,13 @@
 <header id="site-header" data-turbo-permanent>
   <div class="header-row">
     <a class="brand" href="index.html">
-      <img class="brand-mark" src="logo.png" alt="WrksNet logo">
+      <img class="brand-mark" src="logo.png" alt="WRKSNET logo">
       <span class="brand-name">WRKS<span class="accent">NET</span></span>
     </a>
+    <nav class="dnav" aria-label="Main"><a href="services.html">Services</a><a href="free-tools.html">Free Tools</a><a href="tickets.html">Tickets</a><a href="refer.html">Refer &amp; Earn</a><a href="contact.html">Contact</a></nav>
     <div class="header-right">
       <a class="login-btn" href="https://my.wrksnet.com/login"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><polyline points="10 17 15 12 10 7"/><line x1="15" y1="12" x2="3" y2="12"/></svg> Log in</a>
+        <a class="hdr-cta" href="https://my.wrksnet.com/login">Get started <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
         <nav class="nav">
           <button class="nav-btn" id="navBtn" type="button" aria-expanded="false" aria-controls="navMenu" aria-label="Open menu">
             <span class="nav-ico" aria-hidden="true"><span></span><span></span><span></span></span>
@@ -895,7 +957,7 @@
         <div class="hero-col">
           <div class="hero-card">
             <h1>Digital products,<br><span class="grad">delivered in seconds.</span></h1>
-            <p class="lede">WrksNet provides everyday digital services on demand. Fund your balance, choose a service,
+            <p class="lede">WRKSNET provides everyday digital services on demand. Fund your balance, choose a service,
               and your order is delivered to you directly.</p>
             <div class="btn-row">
               <a class="btn btn-main" href="https://my.wrksnet.com/login">Get started <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
@@ -940,38 +1002,45 @@
       <div class="sec-head">
         <h2>Everything in one place.</h2>
         <p>Six groups of services, all under one account and one balance. No separate accounts, no switching apps.</p>
+        <a class="sec-link" href="services.html">Services &amp; pricing <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
       </div>
       <div class="svc-grid">
-          <div class="card">
+          <a class="card svc-card" href="services.html">
             <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.4" width="12" height="19.2" rx="3"/><line x1="10.6" y1="18.5" x2="13.4" y2="18.5"/></svg></div>
             <p class="svc-name">Numbers &amp; eSIMs</p>
             <p class="svc-desc">Second phone numbers and travel data eSIMs, ready when you are.</p>
-          </div>
-          <div class="card">
+            <span class="svc-go">Explore <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+          </a>
+          <a class="card svc-card" href="services.html">
             <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><line x1="2.5" y1="9.8" x2="21.5" y2="9.8"/><line x1="6" y1="14.6" x2="9.8" y2="14.6"/></svg></div>
             <p class="svc-name">Gift Cards</p>
             <p class="svc-desc">Apple and PlayStation gift cards, delivered in seconds.</p>
-          </div>
-          <div class="card">
+            <span class="svc-go">Explore <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+          </a>
+          <a class="card svc-card" href="services.html">
             <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><line x1="2.5" y1="12" x2="21.5" y2="12"/></svg></div>
             <p class="svc-name">Web Services</p>
             <p class="svc-desc">Tools that keep your internet work running smoothly, built for freelancers and developers.</p>
-          </div>
-          <div class="card">
+            <span class="svc-go">Explore <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+          </a>
+          <a class="card svc-card" href="services.html">
             <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 3h19v18l-3-2-3 2-3-2-3 2-3-2-3 2z"/><line x1="6.5" y1="8" x2="17.5" y2="8"/><line x1="6.5" y1="12" x2="17.5" y2="12"/><line x1="6.5" y1="16" x2="13" y2="16"/></svg></div>
             <p class="svc-name">Bill Pay</p>
             <p class="svc-desc">Pay Airtime, Data, and Electricity bills directly from your balance.</p>
-          </div>
-          <div class="card">
+            <span class="svc-go">Explore <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+          </a>
+          <a class="card svc-card" href="free-tools.html">
             <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 17c1.5-2 2.5-3 3-2s-.5 2 .5 2 1.5-1.5 2.5-1"/></svg></div>
             <p class="svc-name">Docs &amp; Sign</p>
             <p class="svc-desc">Edit PDFs, get documents signed and share private files. Free every day.</p>
-          </div>
-          <div class="card">
+            <span class="svc-go">Explore <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+          </a>
+          <a class="card svc-card" href="services.html">
             <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="2"/></svg></div>
             <p class="svc-name">More Services</p>
-            <p class="svc-desc">Invites and tickets for your events, faxes to almost any country, plus a few more tools worth finding.</p>
-          </div>
+            <p class="svc-desc">Plenty more useful tools, all in one place, with new ones added all the time.</p>
+            <span class="svc-go">Explore <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+          </a>
         </div>
       <p class="hero-note" style="text-align:center; margin-top:28px;">All services are subject to our
         <a href="privacy.html" style="color:var(--mist);">Acceptable Use Policy</a>.</p>
@@ -1122,7 +1191,7 @@
     <div class="footer-grid">
       <div>
         <div class="footer-brand">
-          <img class="brand-mark" src="logo.png" alt="WrksNet logo">
+          <img class="brand-mark" src="logo.png" alt="WRKSNET logo">
           <span class="brand-name">WRKS<span class="accent">NET</span></span>
         </div>
         <p class="footer-tagline">Built for scale. Delivered in seconds.</p>
@@ -1161,7 +1230,7 @@
 
 
 <script>
-/* WrksNet runtime. Turbo re-runs body scripts on every page swap, so the year is
+/* WRKSNET runtime. Turbo re-runs body scripts on every page swap, so the year is
    set each time and everything that adds listeners is guarded to run once per tab. */
 (function(){
   var y = document.getElementById('year');
