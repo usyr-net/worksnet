@@ -35,22 +35,6 @@
 @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;font-display:swap;src:url(jetbrains-mono-700.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
 .turbo-progress-bar{height:2px;background:linear-gradient(90deg,#66ffff,#a865e6);}
 
-  /* ---------- about ---------- */
-  .ab-hero{ text-align:center; max-width:800px; margin:0 auto; }
-  .ab-hero .eyebrow{ margin-left:auto; margin-right:auto; }
-  .ab-hero h1{ font-size:clamp(36px,5.2vw,60px); line-height:1.05; font-weight:700; letter-spacing:-1.6px; margin:0 0 18px; }
-  .ab-hero p{ color:var(--mist); font-size:clamp(16px,1.6vw,18.5px); line-height:1.65; margin:0 auto; max-width:36em; }
-  .ab-belief{ display:grid; grid-template-columns:.9fr 1.1fr; gap:clamp(22px,4vw,56px); align-items:center; padding:clamp(28px,4vw,50px); }
-  .ab-belief h2{ font-size:clamp(24px,3vw,34px); line-height:1.18; font-weight:700; letter-spacing:-.7px; margin:0; }
-  .ab-belief p{ color:var(--mist); font-size:16px; line-height:1.7; margin:0 0 12px; } .ab-belief p:last-child{ margin:0; }
-  .ab-gap, .sec-head.ab-gap{ margin-top:clamp(56px,7vw,84px); }
-  .ab-pgrid{ display:grid; grid-template-columns:repeat(6,1fr); gap:16px; }
-  .ab-pgrid .ab-p{ grid-column:span 2; } .ab-pgrid .ab-p:nth-child(4){ grid-column:2 / span 2; }
-  @media (max-width:980px){ .ab-pgrid{ grid-template-columns:1fr 1fr; } .ab-pgrid .ab-p, .ab-pgrid .ab-p:nth-child(4){ grid-column:auto; } }
-  @media (max-width:860px){ .ab-belief{ grid-template-columns:1fr; } }
-  @media (max-width:560px){ .ab-pgrid{ grid-template-columns:1fr; } }
-  .band-close .btn{ min-width:230px; justify-content:center; }
-  @media (max-width:560px){ .band-close .btn{ width:100%; min-width:0; } }
 </style>
 <script src="turbo.js" defer></script>
 
@@ -694,6 +678,22 @@
   .article p, .article li{ font-size:16.5px; line-height:1.75; }
 }
 @media (max-width:1023px){ .dnav, .hdr-cta{ display:none; } }
+  /* ---------- about ---------- */
+  .ab-hero{ text-align:center; max-width:800px; margin:0 auto; }
+  .ab-hero .eyebrow{ margin:0 auto 22px; }
+  .ab-hero h1{ font-size:clamp(36px,5.2vw,60px); line-height:1.05; font-weight:700; letter-spacing:-1.6px; margin:0 0 18px; }
+  .ab-hero p{ color:var(--mist); font-size:clamp(16px,1.6vw,18.5px); line-height:1.65; margin:0 auto; max-width:36em; }
+  .ab-belief{ display:grid; grid-template-columns:.9fr 1.1fr; gap:clamp(22px,4vw,56px); align-items:center; padding:clamp(28px,4vw,50px); }
+  .ab-belief h2{ font-size:clamp(24px,3vw,34px); line-height:1.18; font-weight:700; letter-spacing:-.7px; margin:0; }
+  .ab-belief p{ color:var(--mist); font-size:16px; line-height:1.7; margin:0 0 12px; } .ab-belief p:last-child{ margin:0; }
+  .ab-gap, .sec-head.ab-gap{ margin-top:clamp(56px,7vw,84px); }
+  .ab-pgrid{ display:grid; grid-template-columns:repeat(6,1fr); gap:16px; }
+  .ab-pgrid .ab-p{ grid-column:span 2; } .ab-pgrid .ab-p:nth-child(4){ grid-column:2 / span 2; }
+  @media (max-width:980px){ .ab-pgrid{ grid-template-columns:1fr 1fr; } .ab-pgrid .ab-p, .ab-pgrid .ab-p:nth-child(4){ grid-column:auto; } }
+  @media (max-width:860px){ .ab-belief{ grid-template-columns:1fr; } }
+  @media (max-width:560px){ .ab-pgrid{ grid-template-columns:1fr; } }
+  .band-close .btn{ min-width:230px; justify-content:center; }
+  @media (max-width:560px){ .band-close .btn{ width:100%; min-width:0; } }
 </style>
 <script type="application/ld+json">
 {
@@ -802,40 +802,6 @@
         </div>
       </div>
 
-      <div class="sec-head center ab-gap"><h2>What we offer.</h2><p>Six groups of services, all under one account and one balance.</p></div>
-      <div class="svc-grid">
-          <div class="card">
-            <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.4" width="12" height="19.2" rx="3"/><line x1="10.6" y1="18.5" x2="13.4" y2="18.5"/></svg></div>
-            <p class="svc-name">Numbers &amp; eSIMs</p>
-            <p class="svc-desc">Second phone numbers and travel data eSIMs, ready when you are.</p>
-          </div>
-          <div class="card">
-            <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><line x1="2.5" y1="9.8" x2="21.5" y2="9.8"/><line x1="6" y1="14.6" x2="9.8" y2="14.6"/></svg></div>
-            <p class="svc-name">Gift Cards</p>
-            <p class="svc-desc">Apple and PlayStation gift cards, delivered in seconds.</p>
-          </div>
-          <div class="card">
-            <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><line x1="2.5" y1="12" x2="21.5" y2="12"/></svg></div>
-            <p class="svc-name">Web Services</p>
-            <p class="svc-desc">Tools that keep your internet work running smoothly, built for freelancers and developers.</p>
-          </div>
-          <div class="card">
-            <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 3h19v18l-3-2-3 2-3-2-3 2-3-2-3 2z"/><line x1="6.5" y1="8" x2="17.5" y2="8"/><line x1="6.5" y1="12" x2="17.5" y2="12"/><line x1="6.5" y1="16" x2="13" y2="16"/></svg></div>
-            <p class="svc-name">Bill Pay</p>
-            <p class="svc-desc">Pay Airtime, Data, and Electricity bills directly from your balance.</p>
-          </div>
-          <div class="card">
-            <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 17c1.5-2 2.5-3 3-2s-.5 2 .5 2 1.5-1.5 2.5-1"/></svg></div>
-            <p class="svc-name">Docs &amp; Sign</p>
-            <p class="svc-desc">Edit PDFs, get documents signed and share private files. Free every day.</p>
-          </div>
-          <div class="card">
-            <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="2"/></svg></div>
-            <p class="svc-name">More Services</p>
-            <p class="svc-desc">Plenty more useful tools, all in one place, with new ones added all the time.</p>
-          </div>
-      </div>
-
       <div class="sec-head center ab-gap"><h2>How we work.</h2></div>
       <div class="ab-pgrid"><div class="card ab-p"><div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2.5L5 13.5h6l-1 8 8-11h-6z"/></svg></div><p class="svc-name">Delivered in seconds</p><p class="svc-desc">Orders are fulfilled automatically the moment you place them, day or night.</p></div><div class="card ab-p"><div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></div><p class="svc-name">Only what the order needs</p><p class="svc-desc">We ask for the details a service genuinely needs, like a destination for an eSIM or a meter number for a bill, and nothing more.</p></div><div class="card ab-p"><div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><line x1="2.5" y1="9.8" x2="21.5" y2="9.8"/></svg></div><p class="svc-name">One balance</p><p class="svc-desc">Top up once and spend from your balance, with no card details to enter on every order.</p></div><div class="card ab-p"><div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.6 4.5 5.6v5.8c0 4.6 3.1 8.5 7.5 10 4.4-1.5 7.5-5.4 7.5-10V5.6L12 2.6z"/><path d="m8.6 12.2 2.4 2.4 4.4-4.6"/></svg></div><p class="svc-name">Secure by default</p><p class="svc-desc">Two-factor sign-in, a Spending PIN on every purchase, encrypted connections and 24/7 monitoring.</p></div><div class="card ab-p"><div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3.6-7.2L21 4v5h-5"/><path d="M12 7v5l3 2"/></svg></div><p class="svc-name">Support around the clock</p><p class="svc-desc">Real people on live support, whenever you need help.</p></div></div>
     </div>
@@ -891,9 +857,8 @@
     </div>
     <div class="footer-base">
       <p class="footer-copy">&copy; WRKSNET LIMITED <span id="year">2026</span>.</p>
-      <p class="fine-print">WRKSNET is a digital services platform, not a bank. Card and bank payments are processed by licensed payment providers.
-        Prices and fees are shown before you confirm each order. Delivery times may vary by service and network conditions.
-        Services are subject to the terms of the platforms you use them with, and availability may vary by country.</p>
+      <p class="fine-print">WRKSNET provides paid digital services for personal and business use.
+        Services are subject to the terms of the platforms you use them with.</p>
     </div>
   </footer>
 
