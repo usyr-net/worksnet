@@ -7,13 +7,13 @@
 <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Free PDF Tools, E-Signatures &amp; Invites &mdash; WRKSNET</title>
-<meta name="description" content="Free online tools from WRKSNET: merge, compress and convert PDFs, get documents signed, send private one-time notes and files, and create free invite links.">
+<title>Free PDF Tools, E-Signatures, QR Codes &amp; More &mdash; WRKSNET</title>
+<meta name="description" content="Free online tools from WRKSNET: PDF tools, e-signatures, one-time sharing, QR codes, forms, appointments, virtual queues, invites and expiry reminders.">
 <link rel="canonical" href="https://www.wrksnet.com/free-tools.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="WRKSNET">
-<meta property="og:title" content="Free PDF Tools, E-Signatures &amp; Invites &mdash; WRKSNET">
-<meta property="og:description" content="Free online tools from WRKSNET: merge, compress and convert PDFs, get documents signed, send private one-time notes and files, and create free invite links.">
+<meta property="og:title" content="Free PDF Tools, E-Signatures, QR Codes &amp; More &mdash; WRKSNET">
+<meta property="og:description" content="Free online tools from WRKSNET: PDF tools, e-signatures, one-time sharing, QR codes, forms, appointments, virtual queues, invites and expiry reminders.">
 <meta property="og:url" content="https://www.wrksnet.com/free-tools.html">
 <meta property="og:image" content="https://www.wrksnet.com/og-image.jpg">
 <meta property="og:image:width" content="1200">
@@ -843,6 +843,13 @@
   .article p, .article li{ font-size:16.5px; line-height:1.75; }
 }
 @media (max-width:1023px){ .dnav, .hdr-cta{ display:none; } }
+
+  /* ---------- free tools: section labels ---------- */
+  .ft-lab{ display:flex; align-items:center; gap:14px; margin:0 2px 16px; }
+  .ft-grid + .ft-lab{ margin-top:clamp(36px,4.5vw,56px); }
+  .ft-lab span{ font-family:'JetBrains Mono',monospace; font-size:11.5px; letter-spacing:1.8px; text-transform:uppercase; color:var(--mist); white-space:nowrap; }
+  .ft-lab i{ flex:1; height:1px; background:linear-gradient(90deg,rgba(255,255,255,0.14),rgba(255,255,255,0)); }
+  .ft-grid > .ft-card:last-child:nth-child(odd){ grid-column:1 / -1; }
 </style>
 <script type="application/ld+json">
 {
@@ -891,7 +898,15 @@
    "name": "Are these tools really free?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. Sign in to your WRKSNET account and use them every day at no cost. PDF Tools, E-Signatures and One-Time Share include 5 free uses a day each, and Invites are always free."
+    "text": "Yes. Sign in to your WRKSNET account and use them at no cost. PDF Tools, E-Signatures and One-Time Share include 5 free uses a day each, Smart QR includes 3 free codes a month, Expiry Tracker is free for up to 10 dates, Invites are always free, and Forms, Appointments and Virtual Queue each have a free plan."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is there a paid option?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Only if you want more. Smart QR, Forms, Appointments and Virtual Queue offer an optional upgrade with extra features, paid from your balance. The free plans stay free."
    }
   },
   {
@@ -983,7 +998,7 @@
       <div class="glass hero-card ft-hero">
         <p class="eyebrow"><i></i>Free tools</p>
         <h1>Free, <span class="grad">every day.</span></h1>
-        <p>PDF tools, e-signatures, private sharing and invites. Free with your WRKSNET account, on any phone or computer.</p>
+        <p>Documents, private sharing, QR codes, invites and simple tools for your business. Free with your WRKSNET account, on any phone or computer.</p>
         <div class="btn-row"><a class="btn btn-main" href="https://my.wrksnet.com/login">Try them free <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a></div>
       </div>
     </div>
@@ -991,6 +1006,7 @@
 
   <section class="sec" style="padding-top:0;">
     <div class="wrap">
+      <div class="ft-lab"><span>Documents</span><i></i></div>
       <div class="ft-grid">
         <article class="glass ft-card" id="pdf">
           <div class="ft-top"><div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg></div><h2>PDF Tools</h2><span class="ft-pill">5 free daily</span></div>
@@ -1007,20 +1023,49 @@
           <p>Send a private note or file that opens only once.</p>
           <ul><li>Write a note or attach a file</li><li>Share the link on any app</li><li>Once it's opened, it's gone</li></ul>
         </article>
+        <article class="glass ft-card" id="qr">
+          <div class="ft-top"><div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><path d="M14 14h3v3h-3zM20 20v.01M17 20h.01M20 14v3"/></svg></div><h2>Smart QR</h2><span class="ft-pill">3 free a month</span></div>
+          <p>QR codes for your menu, shop and flyers.</p>
+          <ul><li>Make plain QR codes for free, 3 a month</li><li>Open a website, social page, call, email or text</li><li>Download as a picture, ready to print</li></ul>
+        </article>
+        <article class="glass ft-card" id="expiry">
+          <div class="ft-top"><div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h4"/><path d="M13 3v5h5"/><circle cx="17" cy="17" r="4"/><path d="M17 15v2l1.3 1"/></svg></div><h2>Expiry Tracker</h2><span class="ft-pill">Free &middot; up to 10</span></div>
+          <p>Never miss a renewal date.</p>
+          <ul><li>Add a passport, visa, licence, insurance or anything that expires</li><li>Get an email reminder before each date</li><li>Track up to 10 dates for free</li></ul>
+        </article>
+      </div>
+
+      <div class="ft-lab"><span>Events &amp; business</span><i></i></div>
+      <div class="ft-grid">
         <article class="glass ft-card" id="invites">
           <div class="ft-top"><div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16M9 15l2 2 4-4"/></svg></div><h2>Invites</h2><span class="ft-pill">Always free</span></div>
           <p>Create an invite link for your parties or meetings and see who's coming.</p>
           <ul><li>Guests reply Yes, Maybe or No, with no account needed</li><li>Add a poster, allow a +1 and set a guest limit</li><li>See every reply in one guest list</li></ul>
         </article>
+        <article class="glass ft-card" id="appointments">
+          <div class="ft-top"><div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="13" height="14" rx="2"/><path d="M3 10h13M7 3v4M12 3v4"/><circle cx="17.5" cy="16.5" r="4"/><path d="M17.5 14.8v1.9l1.2.8"/></svg></div><h2>Appointments</h2><span class="ft-pill">Free plan</span></div>
+          <p>Let clients book you online.</p>
+          <ul><li>Get your own booking page link</li><li>Clients pick a time and book in seconds</li><li>Free for up to 50 bookings a month</li></ul>
+        </article>
+        <article class="glass ft-card" id="forms">
+          <div class="ft-top"><div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></div><h2>Forms</h2><span class="ft-pill">Free plan</span></div>
+          <p>Collect orders and sign-ups with one link.</p>
+          <ul><li>Build an order, registration or sign-up form</li><li>See every response in your account</li><li>Free for 1 form and 50 responses a month</li></ul>
+        </article>
+        <article class="glass ft-card" id="queue">
+          <div class="ft-top"><div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="8" r="2"/><circle cx="12" cy="8" r="2"/><circle cx="18" cy="8" r="2"/><path d="M3 17a3 3 0 0 1 6 0M9 17a3 3 0 0 1 6 0M15 17a3 3 0 0 1 6 0"/></svg></div><h2>Virtual Queue</h2><span class="ft-pill">Free plan</span></div>
+          <p>A virtual line. Customers scan and wait anywhere.</p>
+          <ul><li>Print your QR code or poster for the door</li><li>Customers join with no account and get an email</li><li>Free for 1 queue and 30 customers a day</li></ul>
+        </article>
       </div>
 
       <div class="sec-head center pg-gap"><h2>Three steps, <span class="grad">no cost.</span></h2></div>
       <div class="glass glass-pad">
-        <div class="ev-steps" style="--n:3"><div class="step"><div class="step-n">1</div><h3>Sign in</h3><p>Use your WRKSNET account, or create one in a minute.</p></div><div class="step"><div class="step-n">2</div><h3>Pick a tool</h3><p>PDF Tools, E-Signatures, One-Time Share or Invites.</p></div><div class="step"><div class="step-n">3</div><h3>Done</h3><p>Download, send or share. No installs, no payment.</p></div></div>
+        <div class="ev-steps" style="--n:3"><div class="step"><div class="step-n">1</div><h3>Sign in</h3><p>Use your WRKSNET account, or create one in a minute.</p></div><div class="step"><div class="step-n">2</div><h3>Pick a tool</h3><p>Documents, sharing, events or tools for your business.</p></div><div class="step"><div class="step-n">3</div><h3>Done</h3><p>Download, send or share. No installs, no payment.</p></div></div>
       </div>
 
       <div class="sec-head center pg-gap"><h2>Questions</h2></div>
-      <div class="faq" style="max-width:820px; margin:0 auto;"><details><summary>Are these tools really free?</summary><p>Yes. Sign in to your WRKSNET account and use them every day at no cost. PDF Tools, E-Signatures and One-Time Share include 5 free uses a day each, and Invites are always free.</p></details><details><summary>Do I need to add money to my balance?</summary><p>No. You can use the free tools without funding your balance.</p></details><details><summary>Do I need to install anything?</summary><p>No. Everything works in your browser at my.wrksnet.com, on any phone or computer.</p></details><details><summary>What happens to the files I upload to PDF Tools?</summary><p>Your files are deleted once they've been processed.</p></details><details><summary>How many invites can I make?</summary><p>Up to 5 new invites a day, with up to 10 running at once.</p></details></div>
+      <div class="faq" style="max-width:820px; margin:0 auto;"><details><summary>Are these tools really free?</summary><p>Yes. Sign in to your WRKSNET account and use them at no cost. PDF Tools, E-Signatures and One-Time Share include 5 free uses a day each, Smart QR includes 3 free codes a month, Expiry Tracker is free for up to 10 dates, Invites are always free, and Forms, Appointments and Virtual Queue each have a free plan.</p></details><details><summary>Is there a paid option?</summary><p>Only if you want more. Smart QR, Forms, Appointments and Virtual Queue offer an optional upgrade with extra features, paid from your balance. The free plans stay free.</p></details><details><summary>Do I need to add money to my balance?</summary><p>No. You can use the free tools without funding your balance.</p></details><details><summary>Do I need to install anything?</summary><p>No. Everything works in your browser at my.wrksnet.com, on any phone or computer.</p></details><details><summary>What happens to the files I upload to PDF Tools?</summary><p>Your files are deleted once they've been processed.</p></details><details><summary>How many invites can I make?</summary><p>Up to 5 new invites a day, with up to 10 running at once.</p></details></div>
 
       <div class="upd-cta" style="text-align:center; margin-top:clamp(40px,5vw,60px);"><a class="btn btn-main" href="https://my.wrksnet.com/login">Try them free <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a></div>
     </div>
