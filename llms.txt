@@ -1,0 +1,51 @@
+# WRKSNET
+
+> WRKSNET (WRKSNET LIMITED) is a digital services company. One account and one balance for phone numbers, eSIMs, gift cards, web services, bill pay, free document and business tools, and event tickets, delivered in seconds. It works in the browser at https://my.wrksnet.com and in the Telegram bot @wrksnetBot, with the same account and balance on both.
+
+## How it works
+
+- Create an account at https://my.wrksnet.com with an email, or open the Telegram bot @wrksnetBot. Telegram users can log in to the web app with "Log in with Telegram" and keep the same balance and order history.
+- Add balance by bank transfer, mobile transfer or crypto (USDT, Bitcoin), or by card in the web app. The balance updates automatically.
+- Pick a service and pay from the balance. Most orders are delivered instantly. Phone numbers usually receive their code within 1 to 4 minutes, and are refunded to the balance automatically if no code arrives. Fax and letter orders are reviewed before they are sent.
+- WRKSNET AI: in the web app, open AI mode and describe what you need in your own words. It can register a domain, help pick the right eSIM for a trip, and top up data and airtime.
+- Withdrawals are available in the web app only, paid to the user's bank or mobile money account in supported currencies. A 5% fee is shown before the user confirms.
+- WRKSNET is not a bank, a wallet or a money transfer service. Payments are handled by licensed partners.
+
+## Services
+
+- [Services & pricing](https://www.wrksnet.com/services.html): every service group and the common questions.
+  - Numbers & eSIMs: second phone numbers for verification codes, and travel data eSIMs.
+  - Gift Cards: Apple and PlayStation gift cards, delivered in seconds.
+  - Web Services: tools for freelancers and developers, including domain names.
+  - Bill Pay: airtime, data and electricity, paid from the balance.
+  - Docs & Sign: PDF tools, e-signatures and private one-time sharing.
+  - More Services: fax, letters and more tools, with new ones added over time.
+- [Event Tickets](https://www.wrksnet.com/tickets.html): event hosts sell tickets from their own ticket page. Events are approved before going live, buyers get QR tickets by email, tickets are scanned at the door from any phone, and hosts are paid after the event. Free to set up.
+
+## Free tools
+
+- [Free Tools](https://www.wrksnet.com/free-tools.html): free with a WRKSNET account, no balance needed, nothing to install.
+  - PDF Tools: merge, split, compress, convert images or Word to PDF and PDF to images or Word. 5 free a day. Files are deleted after processing.
+  - E-Signatures: upload a document, send the signing link, keep the signed copy. 5 free a day.
+  - One-Time Share: share a note or file by link that is gone once opened. 5 free a day.
+  - Smart QR: QR codes for a website, social page, call, email or text. 3 free a month.
+  - Expiry Tracker: email reminders before passports, visas, licences or insurance expire. Free for up to 10 dates.
+  - Invites: RSVP links (Yes, Maybe, No) with no guest account needed. Always free.
+  - Appointments: a booking page for a business. Free plan up to 50 bookings a month.
+  - Forms: order, registration and sign-up forms. Free plan with 1 form and 50 responses a month.
+  - Virtual Queue: customers join a line by QR code with no account and get an email. Free plan with 1 queue and 30 customers a day.
+  - Smart QR, Forms, Appointments and Virtual Queue have an optional paid upgrade. The free plans stay free.
+
+## Company
+
+- [About WRKSNET](https://www.wrksnet.com/about.html): who we are and how we work. WRKSNET LIMITED is registered in Nigeria and serves customers worldwide.
+- [Refer & Earn](https://www.wrksnet.com/refer.html): users earn $0.50 in balance credit when someone they invite makes a first purchase.
+- [Contact](https://www.wrksnet.com/contact.html): support in the web app or the bot, or support@wrksnet.com.
+- [Privacy Policy & Terms of Service](https://www.wrksnet.com/privacy.html): payments, withdrawals, refunds and acceptable use.
+
+## Links
+
+- Web app: https://my.wrksnet.com
+- Telegram bot: https://t.me/wrksnetBot
+- X: https://x.com/wrksnet
+- Instagram: https://instagram.com/wrksnet
