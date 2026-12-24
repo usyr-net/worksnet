@@ -1105,7 +1105,7 @@
         <div class="rs-code"><span>Response</span><pre><code>{&quot;balance_usd&quot;: 120.5, &quot;currency&quot;: &quot;USD&quot;}</code></pre></div>
 
         <h3>Endpoints</h3>
-        <div class="rs-wrap"><table class="rs-tbl ep"><thead><tr><th>Request</th><th>What it does</th></tr></thead><tbody><tr><td><span class="rs-m">GET</span><code>/v1/balance</code></td><td>Your WRKSNET balance</td></tr><tr><td><span class="rs-m">GET</span><code>/v1/esim/destinations</code></td><td>Countries and regions you can sell</td></tr><tr><td><span class="rs-m">GET</span><code>/v1/esim/plans<wbr>?destination=GB</code></td><td>Data plans and prices for one destination</td></tr><tr><td><span class="rs-m post">POST</span><code>/v1/esim/orders</code></td><td>Buy an eSIM</td></tr><tr><td><span class="rs-m">GET</span><code>/v1/giftcards</code></td><td>Gift cards, prices and stock</td></tr><tr><td><span class="rs-m post">POST</span><code>/v1/giftcards/orders</code></td><td>Buy a gift card</td></tr><tr><td><span class="rs-m">GET</span><code>/v1/orders/{id}</code></td><td>One order and its delivery details</td></tr><tr><td><span class="rs-m">GET</span><code>/v1/orders<wbr>?reference=…</code></td><td>Find an order by your reference</td></tr></tbody></table></div>
+        <div class="rs-wrap"><table class="rs-tbl ep"><thead><tr><th>Request</th><th>What it does</th></tr></thead><tbody><tr><td><span class="rs-m">GET</span><code>/v1/balance</code></td><td>Your WRKSNET balance</td></tr><tr><td><span class="rs-m">GET</span><code>/v1/esim/destinations</code></td><td>Countries and regions you can sell</td></tr><tr><td><span class="rs-m">GET</span><code>/v1/esim/plans<wbr>?destination=GB</code></td><td>Data plans and prices for one destination</td></tr><tr><td><span class="rs-m post">POST</span><code>/v1/esim/orders</code></td><td>Buy an eSIM</td></tr><tr><td><span class="rs-m">GET</span><code>/v1/giftcards</code></td><td>Gift cards, prices and stock</td></tr><tr><td><span class="rs-m post">POST</span><code>/v1/giftcards/orders</code></td><td>Buy a gift card</td></tr><tr><td><span class="rs-m">GET</span><code>/v1/numbers/platforms</code></td><td>Platforms, countries and prices for one-time numbers</td></tr><tr><td><span class="rs-m post">POST</span><code>/v1/numbers/orders</code></td><td>Buy a number for a code</td></tr><tr><td><span class="rs-m">GET</span><code>/v1/proxies/countries</code></td><td>Proxy countries, prices and stock</td></tr><tr><td><span class="rs-m post">POST</span><code>/v1/proxies/orders</code></td><td>Buy a proxy for 1 month</td></tr><tr><td><span class="rs-m">GET</span><code>/v1/proxies</code></td><td>Your proxies and their expiry dates</td></tr><tr><td><span class="rs-m post">POST</span><code>/v1/proxies/{id}/renew</code></td><td>Renew one of your proxies for 1 month</td></tr><tr><td><span class="rs-m">GET</span><code>/v1/orders/{id}</code></td><td>One order and its delivery details</td></tr><tr><td><span class="rs-m">GET</span><code>/v1/orders<wbr>?reference=…</code></td><td>Find an order by your reference</td></tr></tbody></table></div>
 
         <h3>Sell an eSIM</h3>
         <p>Load the plans for a destination, then order one with its <code>plan_code</code>. A destination is a country code like <code>GB</code>, a region id from the destinations list, or <code>global</code>.</p>
@@ -1135,18 +1135,44 @@
         <div class="rs-code"><span>Response</span><pre><code>{&quot;id&quot;: &quot;ord_483&quot;, &quot;reference&quot;: &quot;order-1002&quot;, &quot;type&quot;: &quot;giftcard&quot;, &quot;status&quot;: &quot;completed&quot;,
  &quot;item&quot;: &quot;Apple gift card · $25&quot;, &quot;price_usd&quot;: 29.99, &quot;giftcard&quot;: {&quot;code&quot;: &quot;XXXX-XXXX-XXXX&quot;}}</code></pre></div>
 
+        <h3>Sell a phone number</h3>
+        <p>One-time numbers for receiving a verification code. Load the platforms, then order with a <code>platform</code> and a <code>country_id</code>. The number appears on the order within seconds and the code follows when it arrives.</p>
+        <div class="rs-code"><span>Order</span><pre><code>curl -X POST https://api.wrksnet.com/v1/numbers/orders \
+  -H &quot;Authorization: Bearer wk_live_YOUR_KEY&quot; \
+  -H &quot;Content-Type: application/json&quot; \
+  -d &#x27;{&quot;platform&quot;: &quot;whatsapp&quot;, &quot;country_id&quot;: &quot;1&quot;, &quot;reference&quot;: &quot;order-1003&quot;}&#x27;</code></pre></div>
+        <div class="rs-code"><span>Waiting for the code</span><pre><code>{&quot;id&quot;: &quot;ord_484&quot;, &quot;type&quot;: &quot;number&quot;, &quot;status&quot;: &quot;processing&quot;, &quot;waiting_for&quot;: &quot;code&quot;,
+ &quot;item&quot;: &quot;WhatsApp number · US&quot;, &quot;price_usd&quot;: 3.0, &quot;number&quot;: {&quot;phone&quot;: &quot;+1555…&quot;, &quot;code&quot;: null}}</code></pre></div>
+        <div class="rs-code"><span>Code received</span><pre><code>{&quot;id&quot;: &quot;ord_484&quot;, &quot;status&quot;: &quot;completed&quot;, &quot;number&quot;: {&quot;phone&quot;: &quot;+1555…&quot;, &quot;code&quot;: &quot;123456&quot;}}</code></pre></div>
+        <p>Check the order every few seconds. If no code arrives within 4 minutes, the order is cancelled and refunded to your balance automatically.</p>
+
+        <h3>Sell a proxy</h3>
+        <p>Private proxies for 1 month, delivered in seconds. They work over SOCKS5 and HTTP. Renew a proxy before it expires to keep the same one.</p>
+        <div class="rs-code"><span>Order</span><pre><code>curl -X POST https://api.wrksnet.com/v1/proxies/orders \
+  -H &quot;Authorization: Bearer wk_live_YOUR_KEY&quot; \
+  -H &quot;Content-Type: application/json&quot; \
+  -d &#x27;{&quot;country&quot;: &quot;US&quot;, &quot;reference&quot;: &quot;order-1004&quot;}&#x27;</code></pre></div>
+        <div class="rs-code"><span>Completed order</span><pre><code>{&quot;id&quot;: &quot;ord_485&quot;, &quot;type&quot;: &quot;proxy&quot;, &quot;status&quot;: &quot;completed&quot;, &quot;proxy&quot;: {
+  &quot;id&quot;: 777, &quot;country&quot;: &quot;US&quot;, &quot;expires&quot;: &quot;2027-01-24&quot;,
+  &quot;type&quot;: &quot;socks5&quot;, &quot;proxy&quot;: &quot;host:port:user:pass&quot;
+}}</code></pre></div>
+        <div class="rs-code"><span>Renew</span><pre><code>curl -X POST https://api.wrksnet.com/v1/proxies/777/renew \
+  -H &quot;Authorization: Bearer wk_live_YOUR_KEY&quot; \
+  -H &quot;Content-Type: application/json&quot; \
+  -d &#x27;{&quot;reference&quot;: &quot;order-1005&quot;}&#x27;</code></pre></div>
+
         <h3>References</h3>
         <p>Give every order your own unique <code>reference</code>, such as your order number. If a request times out, send it again with the same reference: you&rsquo;ll get the original order back and you&rsquo;re never charged twice.</p>
 
         <h3>Order status</h3>
-        <div class="rs-wrap"><table class="rs-tbl"><thead><tr><th>Status</th><th>Meaning</th></tr></thead><tbody><tr><td><code>processing</code></td><td>We&rsquo;re preparing the order. Check again in a few seconds.</td></tr><tr><td><code>completed</code></td><td>Delivered. eSIM orders include the activation details; gift card orders include the code.</td></tr><tr><td><code>delayed</code></td><td>Taking longer than usual. We&rsquo;re on it, no action needed.</td></tr><tr><td><code>refunded</code></td><td>Couldn&rsquo;t be delivered. The full price is back in your balance.</td></tr><tr><td><code>failed</code></td><td>The order didn&rsquo;t go through.</td></tr></tbody></table></div>
+        <div class="rs-wrap"><table class="rs-tbl"><thead><tr><th>Status</th><th>Meaning</th></tr></thead><tbody><tr><td><code>processing</code></td><td>We&rsquo;re preparing the order. Check again in a few seconds. Number orders stay here until the code arrives.</td></tr><tr><td><code>completed</code></td><td>Delivered. The order includes what you bought: activation details, a gift card code, a phone code or proxy details.</td></tr><tr><td><code>delayed</code></td><td>Taking longer than usual. We&rsquo;re on it, no action needed.</td></tr><tr><td><code>refunded</code></td><td>Couldn&rsquo;t be delivered. The full price is back in your balance.</td></tr><tr><td><code>failed</code></td><td>The order didn&rsquo;t go through.</td></tr></tbody></table></div>
 
         <h3>Errors</h3>
         <p>Errors come back as <code>{"error": {"code": "…", "message": "…"}}</code> with a clear message you can show or log.</p>
-        <div class="rs-wrap"><table class="rs-tbl er"><thead><tr><th>HTTP</th><th>Code</th><th>Meaning</th></tr></thead><tbody><tr><td>401</td><td><code>missing_key</code> <code>invalid_key</code></td><td>No key, or the key isn&rsquo;t valid</td></tr><tr><td>402</td><td><code>insufficient_balance</code></td><td>Your balance is too low. Nothing was charged</td></tr><tr><td>404</td><td><code>unknown_plan</code> <code>unknown_destination</code></td><td>Load the list again and use a current code</td></tr><tr><td>409</td><td><code>price_changed</code></td><td>The price went above your <code>max_price_usd</code></td></tr><tr><td>409</td><td><code>sold_out</code></td><td>That gift card is out of stock</td></tr><tr><td>429</td><td><code>rate_limited</code> <code>too_many_in_progress</code></td><td>Slow down, or wait for an eSIM to finish</td></tr><tr><td>503</td><td><code>api_paused</code> <code>supplier_unavailable</code></td><td>Try again in a minute</td></tr></tbody></table></div>
+        <div class="rs-wrap"><table class="rs-tbl er"><thead><tr><th>HTTP</th><th>Code</th><th>Meaning</th></tr></thead><tbody><tr><td>401</td><td><code>missing_key</code> <code>invalid_key</code></td><td>No key, or the key isn&rsquo;t valid</td></tr><tr><td>402</td><td><code>insufficient_balance</code></td><td>Your balance is too low. Nothing was charged</td></tr><tr><td>404</td><td><code>unknown_plan</code> <code>unknown_destination</code> <code>unknown_platform</code> <code>unknown_country</code> <code>proxy_not_found</code></td><td>Load the list again and use a current code</td></tr><tr><td>409</td><td><code>price_changed</code></td><td>The price went above your <code>max_price_usd</code></td></tr><tr><td>409</td><td><code>sold_out</code></td><td>That item is out of stock</td></tr><tr><td>429</td><td><code>rate_limited</code> <code>too_many_in_progress</code></td><td>Slow down, or wait for an order in progress to finish</td></tr><tr><td>503</td><td><code>api_paused</code> <code>supplier_unavailable</code></td><td>Try again in a minute</td></tr></tbody></table></div>
 
         <h3>Limits</h3>
-        <p>Up to 120 requests a minute and 3,000 an hour per key, and up to 5 eSIM orders processing at the same time.</p>
+        <p>Up to 120 requests a minute and 3,000 an hour per key. At the same time, you can have up to 10 eSIM orders processing, 10 numbers waiting for a code and 1 proxy request in progress.</p>
       </div>
 
       <div class="sec-head center pg-gap"><h2>Questions</h2></div>
