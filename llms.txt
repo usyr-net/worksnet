@@ -36,6 +36,10 @@
   - Virtual Queue: customers join a line by QR code with no account and get an email. Free plan with 1 queue and 30 customers a day.
   - Smart QR, Forms, Appointments and Virtual Queue have an optional paid upgrade. The free plans stay free.
 
+## Use WRKSNET from an AI assistant
+
+- [Connect your AI](https://www.wrksnet.com/connect-ai.html): connect Claude or another AI assistant that supports custom MCP connectors to WRKSNET at https://my.wrksnet.com/mcp. After the user signs in and taps Allow, the assistant can see their balance, eSIMs, domains and recent orders, check eSIM plans and domain prices, and prepare orders that the user confirms in WRKSNET. It can't buy without the user's confirmation, withdraw, move money or change settings.
+
 ## Company
 
 - [About WRKSNET](https://www.wrksnet.com/about.html): who we are and how we work. WRKSNET LIMITED is registered in Nigeria and serves customers worldwide.
