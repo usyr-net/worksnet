@@ -42,7 +42,7 @@
 
 ## Sell WRKSNET services
 
-- [Reseller Program](https://www.wrksnet.com/reseller.html): businesses can sell WRKSNET eSIMs (data) and Apple and PlayStation gift cards in their own app, website or bot through the WRKSNET Reseller API at https://api.wrksnet.com. Orders are paid from the reseller's WRKSNET balance at normal WRKSNET prices, and resellers set their own selling price. To apply, an account needs an email address and a balance of at least $50; apply in the WRKSNET web app under Settings, then Reseller API. The page documents the endpoints, order statuses, errors and limits.
+- [Reseller Program](https://www.wrksnet.com/reseller.html): businesses can offer WRKSNET services in their own app, website or bot through the WRKSNET Reseller API at https://api.wrksnet.com, with more services added over time. Orders are paid from the reseller's WRKSNET balance at normal WRKSNET prices, and resellers set their own selling price. To apply, an account needs an email address and a balance of at least $50; apply in the WRKSNET web app under Settings, then Reseller API. The page lists the services currently available and documents the endpoints, order statuses, errors and limits.
 
 ## Company
 
