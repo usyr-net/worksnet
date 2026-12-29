@@ -14,12 +14,12 @@
 ## Services
 
 - [Services & pricing](https://www.wrksnet.com/services.html): every service group and the common questions.
-  - Numbers & eSIMs: second phone numbers for verification codes, and travel data eSIMs.
+  - Phone Services: second phone numbers for verification codes, and travel data eSIMs.
   - Gift Cards: Apple and PlayStation gift cards, delivered in seconds.
   - Web Services: tools for freelancers and developers, including domain names.
   - Bill Pay: airtime, data and electricity, paid from the balance.
-  - Docs & Sign: PDF tools, e-signatures and private one-time sharing.
-  - More Services: fax, letters and more tools, with new ones added over time.
+  - Docs & Mail: PDF tools, private one-time sharing, an expiry date tracker, fax and letters.
+  - Business Services: appointments, forms, virtual queues, Smart QR codes, invites, tickets and e-signatures.
 - [Event Tickets](https://www.wrksnet.com/tickets.html): event hosts sell tickets from their own ticket page. Events are approved before going live, buyers get QR tickets by email, tickets are scanned at the door from any phone, and hosts are paid after the event. Free to set up.
 
 ## Free tools
