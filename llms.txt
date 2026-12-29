@@ -19,7 +19,7 @@
   - Web Services: tools for freelancers and developers, including domain names.
   - Bill Pay: airtime, data and electricity, paid from the balance.
   - Docs & Mail: PDF tools, private one-time sharing, an expiry date tracker, fax and letters.
-  - Business Services: appointments, forms, virtual queues, Smart QR codes, invites, tickets and e-signatures.
+  - Business Services: tools that help businesses run and grow, built for owners and their teams.
 - [Event Tickets](https://www.wrksnet.com/tickets.html): event hosts sell tickets from their own ticket page. Events are approved before going live, buyers get QR tickets by email, tickets are scanned at the door from any phone, and hosts are paid after the event. Free to set up.
 
 ## Free tools
