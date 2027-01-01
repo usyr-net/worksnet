@@ -902,6 +902,29 @@
     .fz-grid > .fz-t:last-child:nth-child(odd){ grid-column:1 / -1; flex-direction:row; align-items:center; gap:12px; }
     .fz-grid > .fz-t:last-child:nth-child(odd) em{ margin:0 0 0 auto; }
   }
+
+  /* ---------- travel eSIM box (homepage + services) ---------- */
+  .tb{ display:grid; grid-template-columns:.8fr 1.2fr; gap:clamp(24px,4vw,56px); align-items:center; padding:clamp(26px,3.4vw,46px); }
+  .tb > *{ min-width:0; }
+  .tb-copy .eyebrow{ margin-bottom:16px; }
+  .tb-copy h2{ font-size:clamp(26px,3.4vw,38px); line-height:1.12; font-weight:700; letter-spacing:-.9px; margin:0 0 10px; }
+  .tb-copy p{ margin:0; color:var(--mist); font-size:15.5px; line-height:1.6; }
+  .tb-search{ display:flex; align-items:center; gap:10px; height:58px; margin:0; padding:0 7px 0 18px; border-radius:999px; background:rgba(255,255,255,.06);
+    border:1px solid rgba(102,255,255,.35); box-shadow:0 0 0 5px rgba(102,255,255,.05); }
+  .tb-search svg{ width:19px; height:19px; color:var(--cyan); flex:none; }
+  .tb-search input{ flex:1; min-width:0; background:none; border:0; outline:0; color:#fff; font:500 16px 'Poppins',sans-serif; }
+  .tb-search input::placeholder{ color:var(--mist); }
+  .tb-search button{ flex:none; height:44px; padding:0 20px; border:0; border-radius:999px; font:700 14px 'Poppins',sans-serif; color:#080b16; cursor:pointer;
+    background:linear-gradient(90deg,var(--cyan),var(--violet-soft)); }
+  .tb-chips{ display:grid; grid-template-columns:repeat(3,1fr); gap:9px; margin-top:14px; }
+  .tb-chip{ display:grid; grid-template-columns:auto 1fr; column-gap:10px; align-items:center; padding:10px 13px; border-radius:15px; text-decoration:none; color:var(--ink);
+    background:rgba(255,255,255,.035); border:1px solid rgba(255,255,255,.09); transition:border-color .2s; }
+  .tb-chip:hover{ border-color:rgba(102,255,255,.45); }
+  .tb-fl{ grid-row:span 2; width:26px; height:26px; border-radius:50%; background:url(flags-top.png) 0 0/100% auto no-repeat; box-shadow:0 0 0 1px rgba(255,255,255,.14); }
+  .tb-globe{ background:none; box-shadow:none; font-size:23px; line-height:26px; text-align:center; font-style:normal; }
+  .tb-chip b{ font-size:14px; } .tb-chip small{ font-size:12px; color:var(--mist); }
+  @media (max-width:860px){ .tb{ grid-template-columns:1fr; text-align:center; } .tb-copy .eyebrow{ margin-left:auto; margin-right:auto; } .tb-chip{ text-align:left; } }
+  @media (max-width:420px){ .tb-chips{ grid-template-columns:repeat(2,1fr); } .tb-search{ padding-left:14px; } .tb-search button{ padding:0 14px; font-size:13px; } }
 </style>
 <script type="application/ld+json">
 {
@@ -1100,6 +1123,23 @@
 
 
   
+
+  <!-- travel esim -->
+  <section class="sec" style="padding-top:0">
+    <div class="wrap">
+      <div class="glass tb">
+        <div class="tb-copy">
+          <p class="eyebrow"><i></i>Travel eSIMs</p>
+          <h2>Travelling <span class="grad">soon?</span></h2>
+          <p>Mobile data for your trip, in countries and regions worldwide. Ready in seconds.</p>
+        </div>
+        <div class="tb-find">
+          <form class="tb-search" action="esim.html" method="get" data-turbo="false" role="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg><input name="q" placeholder="Where to?" aria-label="Where are you going?" autocomplete="off"><button type="submit">Find plans</button></form>
+          <div class="tb-chips"><a class="tb-chip" href="esim.html#GB" data-k="GB"><i class="tb-fl" style="background-position:0 0%"></i><b>UK</b><small>See plans</small></a><a class="tb-chip" href="esim.html#TR" data-k="TR"><i class="tb-fl" style="background-position:0 25%"></i><b>Turkey</b><small>See plans</small></a><a class="tb-chip" href="esim.html#US" data-k="US"><i class="tb-fl" style="background-position:0 50%"></i><b>USA</b><small>See plans</small></a><a class="tb-chip" href="esim.html#AE" data-k="AE"><i class="tb-fl" style="background-position:0 75%"></i><b>UAE</b><small>See plans</small></a><a class="tb-chip" href="esim.html#JP" data-k="JP"><i class="tb-fl" style="background-position:0 100%"></i><b>Japan</b><small>See plans</small></a><a class="tb-chip" href="esim.html#g" data-k="g"><i class="tb-fl tb-globe" aria-hidden="true">&#127760;</i><b>Global</b><small>See plans</small></a></div>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <!-- free every day -->
   <section class="secu-zone fz-zone" aria-labelledby="fz-h">
@@ -1376,6 +1416,12 @@
   function idle(){ (window.requestIdleCallback || function(f){ setTimeout(f, 200); })(eager); }
   if (document.readyState === 'complete') idle(); else window.addEventListener('load', idle, { once:true });
 })();
+</script>
+<script>
+(function(){var c=document.querySelectorAll('.tb-chip[data-k]');if(!c.length||!window.fetch)return;
+var k=[].map.call(c,function(a){return a.getAttribute('data-k')}).join(',');
+fetch('https://my.wrksnet.com/public/esim.json?from='+k).then(function(r){return r.ok?r.json():null}).then(function(j){if(!j||!j.from)return;
+[].forEach.call(c,function(a){var v=j.from[a.getAttribute('data-k')];var s=a.querySelector('small');if(typeof v==='number'&&s)s.textContent='from $'+v.toFixed(2);});}).catch(function(){});})();
 </script>
 </body>
 </html>
