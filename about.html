@@ -203,6 +203,7 @@
   }
   .card:hover{ transform:translateY(-4px); border-color:rgba(102,255,255,0.34);
     box-shadow:0 26px 54px -30px rgba(102,255,255,0.45); }
+  .card:hover::after{ content:""; position:absolute; left:0; right:0; bottom:-8px; height:8px; } /* keeps hover steady while the card lifts */
 
   /* ---------- hero ---------- */
   .hero{ padding:clamp(66px,6vw,92px) 0 clamp(38px,5vw,70px); }
