@@ -372,6 +372,7 @@
 
   /* ---------- services ---------- */
   .svc-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+  .svc-card.svc-wide{ grid-column:span 2; }
   .svc-icon{ width:44px; height:44px; border-radius:13px; margin-bottom:15px;
     display:flex; align-items:center; justify-content:center;
     background:linear-gradient(145deg,rgba(102,255,255,0.14),rgba(137,59,204,0.14));
@@ -589,6 +590,7 @@
   }
   @media (max-width:560px){
     .svc-grid{ grid-template-columns:1fr; }
+    .svc-card.svc-wide{ grid-column:auto; }
     .wrap, .header-row{ padding-left:18px; padding-right:18px; }
   }
   @media (prefers-reduced-motion: reduce){
@@ -716,6 +718,7 @@
     .a-t + .a-t{ border-left:1px solid rgba(255,255,255,.08); }
     .a-t b{ flex:1; font-size:11px; font-weight:700; line-height:1.2; white-space:nowrap; } .a-t em{ font-style:normal; font-size:15px; font-weight:700; }
     .a-ic{ flex:none; display:grid; place-items:center; width:28px; height:28px; border-radius:9px; box-shadow:0 6px 14px -6px var(--c,#000); }
+    .a-ic{ filter:saturate(.82) brightness(.93); box-shadow:0 4px 10px -7px var(--c,#000); }
     .a-ic svg{ width:15px; height:15px; fill:none; stroke:#071022; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
     .a-esim{ background:linear-gradient(150deg,#7ef3ee,#1f9b9b); --c:#2dd4bf; } .a-phone{ background:linear-gradient(150deg,#6ee7a0,#16a34a); --c:#4ade80; }
     .a-gift{ background:linear-gradient(150deg,#f9a8d4,#be185d); --c:#f472b6; } .a-web{ background:linear-gradient(150deg,#5eead4,#0f766e); --c:#2dd4bf; }
@@ -1076,7 +1079,7 @@
     <div class="wrap">
       <div class="sec-head">
         <h2>Everything in one place.</h2>
-        <p>Six groups of services, all under one account and one balance. No separate accounts, no switching apps.</p>
+        <p>Five groups of services, all under one account and one balance. No separate accounts, no switching apps.</p>
         <a class="sec-link" href="services.html">Services &amp; pricing <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
       </div>
       <div class="svc-grid">
@@ -1104,16 +1107,10 @@
             <p class="svc-desc">Edit PDFs, share private files, track expiry dates, and send faxes or letters.</p>
             <span class="svc-go">Explore <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
           </a>
-          <a class="card svc-card" href="services.html">
-            <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><line x1="2.5" y1="9.8" x2="21.5" y2="9.8"/><line x1="6" y1="14.6" x2="9.8" y2="14.6"/></svg></div>
-            <p class="svc-name">Gift Cards</p>
-            <p class="svc-desc">Apple and PlayStation gift cards, delivered in seconds.</p>
-            <span class="svc-go">Explore <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
-          </a>
-          <a class="card svc-card" href="services.html">
+          <a class="card svc-card svc-wide" href="services.html">
             <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 3h19v18l-3-2-3 2-3-2-3 2-3-2-3 2z"/><line x1="6.5" y1="8" x2="17.5" y2="8"/><line x1="6.5" y1="12" x2="17.5" y2="12"/><line x1="6.5" y1="16" x2="13" y2="16"/></svg></div>
-            <p class="svc-name">Bill Pay</p>
-            <p class="svc-desc">Pay Airtime, Data, and Electricity bills directly from your balance.</p>
+            <p class="svc-name">Bills &amp; Top-ups</p>
+            <p class="svc-desc">Airtime, data and electricity, plus gift cards, paid straight from your balance.</p>
             <span class="svc-go">Explore <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
           </a>
         </div>

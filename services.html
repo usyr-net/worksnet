@@ -420,6 +420,7 @@
 
   /* ---------- services ---------- */
   .svc-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+  .svc-grid > .svc-wide{ grid-column:span 2; }
   .svc-icon{ width:44px; height:44px; border-radius:13px; margin-bottom:15px;
     display:flex; align-items:center; justify-content:center;
     background:linear-gradient(145deg,rgba(102,255,255,0.14),rgba(137,59,204,0.14));
@@ -522,6 +523,7 @@
   }
   @media (max-width:560px){
     .svc-grid{ grid-template-columns:1fr; }
+    .svc-grid > .svc-wide{ grid-column:auto; }
     .wrap, .header-row{ padding-left:18px; padding-right:18px; }
   }
   @media (prefers-reduced-motion: reduce){
@@ -807,19 +809,6 @@
    "@type": "Offer",
    "itemOffered": {
     "@type": "Service",
-    "name": "Gift Cards",
-    "description": "Apple and PlayStation gift cards, delivered in seconds.",
-    "provider": {
-     "@id": "https://www.wrksnet.com/#organization"
-    },
-    "areaServed": "Worldwide",
-    "url": "https://www.wrksnet.com/services.html"
-   }
-  },
-  {
-   "@type": "Offer",
-   "itemOffered": {
-    "@type": "Service",
     "name": "Web Services",
     "description": "Tools that keep your internet work running smoothly, built for freelancers and developers, including domain names.",
     "provider": {
@@ -833,8 +822,8 @@
    "@type": "Offer",
    "itemOffered": {
     "@type": "Service",
-    "name": "Bill Pay",
-    "description": "Pay airtime, data and electricity bills directly from your balance.",
+    "name": "Bills & Top-ups",
+    "description": "Airtime, data and electricity, plus gift cards, paid straight from your balance.",
     "provider": {
      "@id": "https://www.wrksnet.com/#organization"
     },
@@ -974,15 +963,10 @@
             <p class="svc-name">Docs &amp; Mail</p>
             <p class="svc-desc">Edit PDFs, share private files, track expiry dates, and send faxes or letters.</p>
           </div>
-          <div class="card">
-            <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><line x1="2.5" y1="9.8" x2="21.5" y2="9.8"/><line x1="6" y1="14.6" x2="9.8" y2="14.6"/></svg></div>
-            <p class="svc-name">Gift Cards</p>
-            <p class="svc-desc">Apple and PlayStation gift cards, delivered in seconds.</p>
-          </div>
-          <div class="card">
+          <div class="card svc-wide">
             <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 3h19v18l-3-2-3 2-3-2-3 2-3-2-3 2z"/><line x1="6.5" y1="8" x2="17.5" y2="8"/><line x1="6.5" y1="12" x2="17.5" y2="12"/><line x1="6.5" y1="16" x2="13" y2="16"/></svg></div>
-            <p class="svc-name">Bill Pay</p>
-            <p class="svc-desc">Pay Airtime, Data, and Electricity bills directly from your balance.</p>
+            <p class="svc-name">Bills &amp; Top-ups</p>
+            <p class="svc-desc">Airtime, data and electricity, plus gift cards, paid straight from your balance.</p>
           </div>
         </div>
       <p class="grid-note">All services are subject to our <a href="privacy.html">Acceptable Use Policy</a>.</p>
